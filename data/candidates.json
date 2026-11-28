@@ -13287,11 +13287,11 @@
     "address": "5gQdgbcg5jjFx1iYiQB3HzdB92L8EXYi29uaa8YrmFF8",
     "symbol": "CHADLON",
     "name": "CHADLON",
-    "liquidity_usd": 16727.461691842316,
+    "liquidity_usd": 1.2122479437160313e-05,
     "source_listed_at": "2026-11-26T23:46:45",
     "peak_liquidity_usd": 16727.461691842316,
-    "last_checked_at": "2026-11-26T23:47:04.875711+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-11-28T18:52:50.988944+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-11-27T08:15:32.861659+00:00",
@@ -13301,7 +13301,7 @@
     "liquidity_usd": 7756.0403486686055,
     "source_listed_at": "2026-11-27T08:14:45",
     "peak_liquidity_usd": 7756.0403486686055,
-    "last_checked_at": "2026-11-27T08:15:33.403348+00:00",
+    "last_checked_at": "2026-11-28T18:52:50.988944+00:00",
     "rug_flag": false
   },
   {
@@ -13312,7 +13312,7 @@
     "liquidity_usd": 14924.461980496875,
     "source_listed_at": "2026-11-27T08:14:37",
     "peak_liquidity_usd": 14924.461980496875,
-    "last_checked_at": "2026-11-27T08:15:33.403348+00:00",
+    "last_checked_at": "2026-11-28T18:52:50.988944+00:00",
     "rug_flag": false
   },
   {
