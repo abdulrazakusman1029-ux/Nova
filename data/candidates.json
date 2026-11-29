@@ -13276,11 +13276,11 @@
     "address": "5T5sTZRoFZenpWTrC6npLoeEYzH5is58APrJr6KHDSUv",
     "symbol": "TOGI",
     "name": "Togi Coin",
-    "liquidity_usd": 19139.250953173225,
+    "liquidity_usd": 2.8942340024291928e-05,
     "source_listed_at": "2026-11-26T23:46:51",
     "peak_liquidity_usd": 19139.250953173225,
-    "last_checked_at": "2026-11-28T10:16:24.241355+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-11-29T17:43:40.300165+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-11-26T23:47:04.425371+00:00",
@@ -13290,7 +13290,7 @@
     "liquidity_usd": 1.2122479437160313e-05,
     "source_listed_at": "2026-11-26T23:46:45",
     "peak_liquidity_usd": 16727.461691842316,
-    "last_checked_at": "2026-11-28T18:52:50.988944+00:00",
+    "last_checked_at": "2026-11-29T17:43:40.300165+00:00",
     "rug_flag": true
   },
   {
@@ -13301,7 +13301,7 @@
     "liquidity_usd": 7756.0403486686055,
     "source_listed_at": "2026-11-27T08:14:45",
     "peak_liquidity_usd": 7756.0403486686055,
-    "last_checked_at": "2026-11-28T18:52:50.988944+00:00",
+    "last_checked_at": "2026-11-29T17:43:40.300165+00:00",
     "rug_flag": false
   },
   {
