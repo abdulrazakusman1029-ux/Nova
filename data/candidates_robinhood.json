@@ -63134,14 +63134,14 @@
     "last_checked_at": "",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 38,
+      "risk_score": 33,
       "momentum": "Too new to tell",
       "depth_tier": "Nascent",
       "conditions_met": 3,
       "conditions_total": 4,
-      "verdict": "Mixed signals",
-      "verdict_tone": "warning",
-      "pattern_outcome": "undetermined",
+      "verdict": "Clean so far, too early to call",
+      "verdict_tone": "good",
+      "pattern_outcome": "faded",
       "pattern_score": null,
       "pattern_label": "Not enough resolved history yet to compare against"
     }
@@ -63167,14 +63167,14 @@
     "last_checked_at": "",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 5,
+      "risk_score": 3,
       "momentum": "Too new to tell",
       "depth_tier": "Established",
       "conditions_met": 4,
       "conditions_total": 4,
       "verdict": "Clean so far, too early to call",
       "verdict_tone": "good",
-      "pattern_outcome": "undetermined",
+      "pattern_outcome": "faded",
       "pattern_score": null,
       "pattern_label": "Not enough resolved history yet to compare against"
     }
@@ -63200,14 +63200,14 @@
     "last_checked_at": "2026-11-27T18:53:26.748616+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 31,
+      "risk_score": 26,
       "momentum": "Steady",
       "depth_tier": "Early",
       "conditions_met": 4,
       "conditions_total": 4,
       "verdict": "Holding steady",
       "verdict_tone": "good",
-      "pattern_outcome": "undetermined",
+      "pattern_outcome": "faded",
       "pattern_score": null,
       "pattern_label": "Not enough resolved history yet to compare against"
     }
@@ -63237,14 +63237,14 @@
     "last_checked_at": "2026-11-27T18:53:26.748616+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 33,
+      "risk_score": 28,
       "momentum": "Steady",
       "depth_tier": "Early",
       "conditions_met": 4,
       "conditions_total": 4,
       "verdict": "Holding steady",
       "verdict_tone": "good",
-      "pattern_outcome": "undetermined",
+      "pattern_outcome": "faded",
       "pattern_score": null,
       "pattern_label": "Not enough resolved history yet to compare against"
     }
@@ -63274,14 +63274,14 @@
     "last_checked_at": "2026-11-27T18:53:26.748616+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 38,
+      "risk_score": 33,
       "momentum": "Steady",
       "depth_tier": "Nascent",
       "conditions_met": 3,
       "conditions_total": 4,
-      "verdict": "Mixed signals",
-      "verdict_tone": "warning",
-      "pattern_outcome": "undetermined",
+      "verdict": "Holding steady",
+      "verdict_tone": "good",
+      "pattern_outcome": "faded",
       "pattern_score": null,
       "pattern_label": "Not enough resolved history yet to compare against"
     }
@@ -63311,14 +63311,14 @@
     "last_checked_at": "2026-11-27T18:53:26.748616+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 30,
+      "risk_score": 25,
       "momentum": "Steady",
       "depth_tier": "Early",
       "conditions_met": 4,
       "conditions_total": 4,
       "verdict": "Holding steady",
       "verdict_tone": "good",
-      "pattern_outcome": "undetermined",
+      "pattern_outcome": "faded",
       "pattern_score": null,
       "pattern_label": "Not enough resolved history yet to compare against"
     }
@@ -63348,14 +63348,14 @@
     "last_checked_at": "2026-11-27T18:53:26.748616+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 5,
+      "risk_score": 3,
       "momentum": "Steady",
       "depth_tier": "Building",
       "conditions_met": 4,
       "conditions_total": 4,
       "verdict": "Holding steady",
       "verdict_tone": "good",
-      "pattern_outcome": "undetermined",
+      "pattern_outcome": "faded",
       "pattern_score": null,
       "pattern_label": "Not enough resolved history yet to compare against"
     }
@@ -63846,7 +63846,7 @@
     "last_checked_at": "2026-11-28T18:52:52.573765+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 46,
+      "risk_score": 38,
       "momentum": "Steady",
       "depth_tier": "Early",
       "conditions_met": 4,
@@ -63883,7 +63883,7 @@
     "last_checked_at": "2026-11-28T18:52:52.573765+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 47,
+      "risk_score": 39,
       "momentum": "Steady",
       "depth_tier": "Early",
       "conditions_met": 4,
@@ -63920,7 +63920,7 @@
     "last_checked_at": "2026-11-28T18:52:52.573765+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 48,
+      "risk_score": 40,
       "momentum": "Steady",
       "depth_tier": "Early",
       "conditions_met": 4,
@@ -63957,13 +63957,227 @@
     "last_checked_at": "2026-11-28T18:52:52.573765+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 20,
+      "risk_score": 12,
       "momentum": "Steady",
       "depth_tier": "Breakout",
       "conditions_met": 4,
       "conditions_total": 4,
       "verdict": "Holding steady",
       "verdict_tone": "good",
+      "pattern_outcome": "undetermined",
+      "pattern_score": null,
+      "pattern_label": "Not enough resolved history yet to compare against"
+    }
+  },
+  {
+    "discovered_at": "2026-11-29T00:31:32.146002+00:00",
+    "chain": "robinhood",
+    "dex": "uniswap-v4-robinhood",
+    "address": "0x52835250ce3265d0b52be46324866b510465eb65438da0b5632d1754ad19a0f2",
+    "token_address": "",
+    "symbol": "FIX6900 / WETH 1%",
+    "name": "FIX6900 / WETH 1%",
+    "liquidity_usd": 13140.2507,
+    "pool_created_at": "2026-11-29T00:29:04Z",
+    "peak_liquidity_usd": 13140.2507,
+    "first_liquidity_usd": 13140.2507,
+    "liquidity_history": [
+      {
+        "at": "2026-11-29T00:31:32.146002+00:00",
+        "liquidity_usd": 13140.2507
+      }
+    ],
+    "last_checked_at": "",
+    "rug_flag": false,
+    "analysis": {
+      "risk_score": 51,
+      "momentum": "Too new to tell",
+      "depth_tier": "Nascent",
+      "conditions_met": 3,
+      "conditions_total": 4,
+      "verdict": "Mixed signals",
+      "verdict_tone": "warning",
+      "pattern_outcome": "undetermined",
+      "pattern_score": null,
+      "pattern_label": "Not enough resolved history yet to compare against"
+    }
+  },
+  {
+    "discovered_at": "2026-11-29T00:31:32.146041+00:00",
+    "chain": "robinhood",
+    "dex": "uniswap-v4-robinhood",
+    "address": "0xa1def116ce6b2f88afd3281f639e00dfcd05e566bd09dcf0e8ea1b46bd7e23a3",
+    "token_address": "",
+    "symbol": "FAUCET / WETH 1%",
+    "name": "FAUCET / WETH 1%",
+    "liquidity_usd": 23411.3716,
+    "pool_created_at": "2026-11-29T00:28:19Z",
+    "peak_liquidity_usd": 23411.3716,
+    "first_liquidity_usd": 23411.3716,
+    "liquidity_history": [
+      {
+        "at": "2026-11-29T00:31:32.146041+00:00",
+        "liquidity_usd": 23411.3716
+      }
+    ],
+    "last_checked_at": "2026-11-29T00:31:32.549936+00:00",
+    "rug_flag": false,
+    "analysis": {
+      "risk_score": 47,
+      "momentum": "Steady",
+      "depth_tier": "Early",
+      "conditions_met": 4,
+      "conditions_total": 4,
+      "verdict": "Mixed signals",
+      "verdict_tone": "warning",
+      "pattern_outcome": "undetermined",
+      "pattern_score": null,
+      "pattern_label": "Not enough resolved history yet to compare against"
+    }
+  },
+  {
+    "discovered_at": "2026-11-29T00:31:32.146052+00:00",
+    "chain": "robinhood",
+    "dex": "uniswap-v4-robinhood",
+    "address": "0xf20a1143ca9b8236b0f071b1ee26698951f0e67c9e214a2ebfe0cc1f219da1b0",
+    "token_address": "",
+    "symbol": "Fortnite2 / WETH 1%",
+    "name": "Fortnite2 / WETH 1%",
+    "liquidity_usd": 21610.6161,
+    "pool_created_at": "2026-11-29T00:28:07Z",
+    "peak_liquidity_usd": 21610.6161,
+    "first_liquidity_usd": 16928.4929,
+    "liquidity_history": [
+      {
+        "at": "2026-11-29T00:31:32.146052+00:00",
+        "liquidity_usd": 16928.4929
+      },
+      {
+        "at": "2026-11-29T00:31:32.549936+00:00",
+        "liquidity_usd": 21610.6161
+      }
+    ],
+    "last_checked_at": "2026-11-29T00:31:32.549936+00:00",
+    "rug_flag": false,
+    "analysis": {
+      "risk_score": 48,
+      "momentum": "Growing",
+      "depth_tier": "Early",
+      "conditions_met": 4,
+      "conditions_total": 4,
+      "verdict": "Risky, but gaining traction",
+      "verdict_tone": "warning",
+      "pattern_outcome": "undetermined",
+      "pattern_score": null,
+      "pattern_label": "Not enough resolved history yet to compare against"
+    }
+  },
+  {
+    "discovered_at": "2026-11-29T00:31:32.146060+00:00",
+    "chain": "robinhood",
+    "dex": "uniswap-v4-robinhood",
+    "address": "0xbb5557bd77cd651684dc5b11e8b4b6994c559526bee29446ce5e44641fda5c9b",
+    "token_address": "",
+    "symbol": "AI / WETH 0.01%",
+    "name": "AI / WETH 0.01%",
+    "liquidity_usd": 0.0,
+    "pool_created_at": "2026-11-29T00:24:02Z",
+    "peak_liquidity_usd": 17426.901,
+    "first_liquidity_usd": 17426.901,
+    "liquidity_history": [
+      {
+        "at": "2026-11-29T00:31:32.146060+00:00",
+        "liquidity_usd": 17426.901
+      },
+      {
+        "at": "2026-11-29T00:31:32.549936+00:00",
+        "liquidity_usd": 0.0
+      }
+    ],
+    "last_checked_at": "2026-11-29T00:31:32.549936+00:00",
+    "rug_flag": true,
+    "analysis": {
+      "risk_score": 97,
+      "momentum": "Collapsed",
+      "depth_tier": "Nascent",
+      "conditions_met": 0,
+      "conditions_total": 4,
+      "verdict": "Flagged \u2014 liquidity collapsed",
+      "verdict_tone": "critical",
+      "pattern_outcome": "rugged",
+      "pattern_score": null,
+      "pattern_label": "Not enough resolved history yet to compare against"
+    }
+  },
+  {
+    "discovered_at": "2026-11-29T00:31:32.146067+00:00",
+    "chain": "robinhood",
+    "dex": "uniswap-v2-robinhood",
+    "address": "0x38f7469ad5e71e985349108820792b0020c2483d",
+    "token_address": "",
+    "symbol": "PONGPONG / WETH",
+    "name": "PONGPONG / WETH",
+    "liquidity_usd": 105929.7009,
+    "pool_created_at": "2026-11-29T00:14:11Z",
+    "peak_liquidity_usd": 105972.9886,
+    "first_liquidity_usd": 105972.9886,
+    "liquidity_history": [
+      {
+        "at": "2026-11-29T00:31:32.146067+00:00",
+        "liquidity_usd": 105972.9886
+      },
+      {
+        "at": "2026-11-29T00:31:32.549936+00:00",
+        "liquidity_usd": 105929.7009
+      }
+    ],
+    "last_checked_at": "2026-11-29T00:31:32.549936+00:00",
+    "rug_flag": false,
+    "analysis": {
+      "risk_score": 20,
+      "momentum": "Steady",
+      "depth_tier": "Building",
+      "conditions_met": 4,
+      "conditions_total": 4,
+      "verdict": "Holding steady",
+      "verdict_tone": "good",
+      "pattern_outcome": "undetermined",
+      "pattern_score": null,
+      "pattern_label": "Not enough resolved history yet to compare against"
+    }
+  },
+  {
+    "discovered_at": "2026-11-29T00:31:32.146074+00:00",
+    "chain": "robinhood",
+    "dex": "uniswap-v3-robinhood",
+    "address": "0xf65e95b62bf5be2093ce16e76ab3feeed3ebfa6c",
+    "token_address": "",
+    "symbol": "CEO / WETH 1%",
+    "name": "CEO / WETH 1%",
+    "liquidity_usd": 20602.4187,
+    "pool_created_at": "2026-11-29T00:12:35Z",
+    "peak_liquidity_usd": 20662.1395,
+    "first_liquidity_usd": 20662.1395,
+    "liquidity_history": [
+      {
+        "at": "2026-11-29T00:31:32.146074+00:00",
+        "liquidity_usd": 20662.1395
+      },
+      {
+        "at": "2026-11-29T00:31:32.549936+00:00",
+        "liquidity_usd": 20602.4187
+      }
+    ],
+    "last_checked_at": "2026-11-29T00:31:32.549936+00:00",
+    "rug_flag": false,
+    "analysis": {
+      "risk_score": 48,
+      "momentum": "Steady",
+      "depth_tier": "Early",
+      "conditions_met": 4,
+      "conditions_total": 4,
+      "verdict": "Mixed signals",
+      "verdict_tone": "warning",
       "pattern_outcome": "undetermined",
       "pattern_score": null,
       "pattern_label": "Not enough resolved history yet to compare against"
