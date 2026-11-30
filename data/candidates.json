@@ -13309,11 +13309,11 @@
     "address": "ECrXkTbBR6wvnRWKTvBXqrxT3T3KELdbzHow7VyyUZBs",
     "symbol": "HALFKEY",
     "name": "HALFKEY",
-    "liquidity_usd": 14924.461980496875,
+    "liquidity_usd": 7.502472827231484e-05,
     "source_listed_at": "2026-11-27T08:14:37",
     "peak_liquidity_usd": 14924.461980496875,
-    "last_checked_at": "2026-11-28T18:52:50.988944+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-11-30T00:02:00.845015+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-11-27T18:53:25.222698+00:00",
@@ -13323,7 +13323,7 @@
     "liquidity_usd": 15102.427543340615,
     "source_listed_at": "2026-11-27T18:53:04",
     "peak_liquidity_usd": 15102.427543340615,
-    "last_checked_at": "2026-11-29T00:31:30.756807+00:00",
+    "last_checked_at": "2026-11-30T00:02:00.845015+00:00",
     "rug_flag": false
   },
   {
@@ -13345,7 +13345,7 @@
     "liquidity_usd": 15422.40422318492,
     "source_listed_at": "2026-11-29T00:31:10",
     "peak_liquidity_usd": 15422.40422318492,
-    "last_checked_at": "2026-11-29T00:31:30.756807+00:00",
+    "last_checked_at": "2026-11-30T00:02:00.845015+00:00",
     "rug_flag": false
   },
   {
