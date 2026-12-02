@@ -13367,7 +13367,29 @@
     "liquidity_usd": 0.01981691746646247,
     "source_listed_at": "2026-11-30T08:00:45",
     "peak_liquidity_usd": 15209.553125972287,
-    "last_checked_at": "2026-12-01T10:46:59.647750+00:00",
+    "last_checked_at": "2026-12-02T08:53:33.990247+00:00",
     "rug_flag": true
+  },
+  {
+    "discovered_at": "2026-12-02T08:53:33.585005+00:00",
+    "address": "3GAr4ksd6PkZNz9FQ5H1reRjjQppCxXQjHTXToBumz81",
+    "symbol": "BUFFET",
+    "name": "Warren Buffet",
+    "liquidity_usd": 40780.817066559466,
+    "source_listed_at": "2026-12-02T08:53:15",
+    "peak_liquidity_usd": 40780.817066559466,
+    "last_checked_at": "2026-12-02T08:53:33.990247+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-02T08:53:33.585031+00:00",
+    "address": "8a2FAwUee1a7UDFDm3FXaqkGD97m3oM5haTvCRWjbonk",
+    "symbol": "CLALOCK",
+    "name": "CLAUDE LOCK",
+    "liquidity_usd": 87192.86907049353,
+    "source_listed_at": "2026-12-02T08:53:03",
+    "peak_liquidity_usd": 87192.86907049353,
+    "last_checked_at": "2026-12-02T08:53:33.990247+00:00",
+    "rug_flag": false
   }
 ]
