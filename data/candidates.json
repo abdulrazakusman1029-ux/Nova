@@ -13378,7 +13378,7 @@
     "liquidity_usd": 40780.817066559466,
     "source_listed_at": "2026-12-02T08:53:15",
     "peak_liquidity_usd": 40780.817066559466,
-    "last_checked_at": "2026-12-02T08:53:33.990247+00:00",
+    "last_checked_at": "2026-12-03T11:25:10.333759+00:00",
     "rug_flag": false
   },
   {
@@ -13389,7 +13389,18 @@
     "liquidity_usd": 87192.86907049353,
     "source_listed_at": "2026-12-02T08:53:03",
     "peak_liquidity_usd": 87192.86907049353,
-    "last_checked_at": "2026-12-02T08:53:33.990247+00:00",
+    "last_checked_at": "2026-12-03T11:25:10.333759+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-03T11:25:09.666451+00:00",
+    "address": "8EZxgKKSptyExgD3H7cdbvTsKbM3siRXYqeD7S75FZg7",
+    "symbol": "NNGT",
+    "name": "A2 XDC XLM4 XMR NIGHT5",
+    "liquidity_usd": 12865.579492296167,
+    "source_listed_at": "2026-12-03T11:24:46",
+    "peak_liquidity_usd": 12865.579492296167,
+    "last_checked_at": "2026-12-03T11:25:10.333759+00:00",
     "rug_flag": false
   }
 ]
