@@ -13378,7 +13378,7 @@
     "liquidity_usd": 0.0001036132667569036,
     "source_listed_at": "2026-12-02T08:53:15",
     "peak_liquidity_usd": 40780.817066559466,
-    "last_checked_at": "2026-12-04T07:49:58.516935+00:00",
+    "last_checked_at": "2026-12-04T16:55:20.900373+00:00",
     "rug_flag": true
   },
   {
@@ -13401,6 +13401,28 @@
     "source_listed_at": "2026-12-03T11:24:46",
     "peak_liquidity_usd": 12865.579492296167,
     "last_checked_at": "2026-12-04T07:49:58.516935+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-04T16:55:13.176397+00:00",
+    "address": "DKEnWSg7jQWtvbuiRm2uX53HCmzJK8y7Gfniuhwomoon",
+    "symbol": "Santram",
+    "name": "SANTA RAMPAGE",
+    "liquidity_usd": 56836.1144203062,
+    "source_listed_at": "2026-12-04T16:55:05",
+    "peak_liquidity_usd": 56836.1144203062,
+    "last_checked_at": "2026-12-04T16:55:20.900373+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-04T16:55:13.176421+00:00",
+    "address": "5f1eSBG4eQRiqyxL96mi1uA7G9Cz4RR1uWXuGSoezsep",
+    "symbol": "JESUS",
+    "name": "So Did Jesus",
+    "liquidity_usd": 12456.111556945118,
+    "source_listed_at": "2026-12-04T16:55:01",
+    "peak_liquidity_usd": 12456.111556945118,
+    "last_checked_at": "2026-12-04T16:55:20.900373+00:00",
     "rug_flag": false
   }
 ]
