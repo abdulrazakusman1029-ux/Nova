@@ -13375,11 +13375,11 @@
     "address": "3GAr4ksd6PkZNz9FQ5H1reRjjQppCxXQjHTXToBumz81",
     "symbol": "BUFFET",
     "name": "Warren Buffet",
-    "liquidity_usd": 40780.817066559466,
+    "liquidity_usd": 0.0001036132667569036,
     "source_listed_at": "2026-12-02T08:53:15",
     "peak_liquidity_usd": 40780.817066559466,
-    "last_checked_at": "2026-12-03T11:25:10.333759+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-04T07:49:58.516935+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-02T08:53:33.585031+00:00",
@@ -13389,7 +13389,7 @@
     "liquidity_usd": 87192.86907049353,
     "source_listed_at": "2026-12-02T08:53:03",
     "peak_liquidity_usd": 87192.86907049353,
-    "last_checked_at": "2026-12-03T11:25:10.333759+00:00",
+    "last_checked_at": "2026-12-04T07:49:58.516935+00:00",
     "rug_flag": false
   },
   {
@@ -13400,7 +13400,7 @@
     "liquidity_usd": 12865.579492296167,
     "source_listed_at": "2026-12-03T11:24:46",
     "peak_liquidity_usd": 12865.579492296167,
-    "last_checked_at": "2026-12-03T11:25:10.333759+00:00",
+    "last_checked_at": "2026-12-04T07:49:58.516935+00:00",
     "rug_flag": false
   }
 ]
