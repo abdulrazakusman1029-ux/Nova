@@ -13378,7 +13378,7 @@
     "liquidity_usd": 0.0001036132667569036,
     "source_listed_at": "2026-12-02T08:53:15",
     "peak_liquidity_usd": 40780.817066559466,
-    "last_checked_at": "2026-12-04T16:55:20.900373+00:00",
+    "last_checked_at": "2026-12-04T23:51:14.636539+00:00",
     "rug_flag": true
   },
   {
@@ -13386,11 +13386,11 @@
     "address": "8a2FAwUee1a7UDFDm3FXaqkGD97m3oM5haTvCRWjbonk",
     "symbol": "CLALOCK",
     "name": "CLAUDE LOCK",
-    "liquidity_usd": 87192.86907049353,
+    "liquidity_usd": 0.0006482289713677478,
     "source_listed_at": "2026-12-02T08:53:03",
     "peak_liquidity_usd": 87192.86907049353,
-    "last_checked_at": "2026-12-04T07:49:58.516935+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-04T23:51:14.636539+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-03T11:25:09.666451+00:00",
@@ -13400,7 +13400,7 @@
     "liquidity_usd": 12865.579492296167,
     "source_listed_at": "2026-12-03T11:24:46",
     "peak_liquidity_usd": 12865.579492296167,
-    "last_checked_at": "2026-12-04T07:49:58.516935+00:00",
+    "last_checked_at": "2026-12-04T23:51:14.636539+00:00",
     "rug_flag": false
   },
   {
