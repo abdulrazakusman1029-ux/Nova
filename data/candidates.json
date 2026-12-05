@@ -13378,7 +13378,7 @@
     "liquidity_usd": 0.0001036132667569036,
     "source_listed_at": "2026-12-02T08:53:15",
     "peak_liquidity_usd": 40780.817066559466,
-    "last_checked_at": "2026-12-04T23:51:14.636539+00:00",
+    "last_checked_at": "2026-12-05T07:33:19.860721+00:00",
     "rug_flag": true
   },
   {
@@ -13408,11 +13408,11 @@
     "address": "DKEnWSg7jQWtvbuiRm2uX53HCmzJK8y7Gfniuhwomoon",
     "symbol": "Santram",
     "name": "SANTA RAMPAGE",
-    "liquidity_usd": 56836.1144203062,
+    "liquidity_usd": 0.0003864534393415742,
     "source_listed_at": "2026-12-04T16:55:05",
     "peak_liquidity_usd": 56836.1144203062,
-    "last_checked_at": "2026-12-04T16:55:20.900373+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-05T07:33:19.860721+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-04T16:55:13.176421+00:00",
@@ -13422,7 +13422,7 @@
     "liquidity_usd": 12456.111556945118,
     "source_listed_at": "2026-12-04T16:55:01",
     "peak_liquidity_usd": 12456.111556945118,
-    "last_checked_at": "2026-12-04T16:55:20.900373+00:00",
+    "last_checked_at": "2026-12-05T07:33:19.860721+00:00",
     "rug_flag": false
   }
 ]
