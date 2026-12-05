@@ -13400,7 +13400,7 @@
     "liquidity_usd": 12865.579492296167,
     "source_listed_at": "2026-12-03T11:24:46",
     "peak_liquidity_usd": 12865.579492296167,
-    "last_checked_at": "2026-12-05T17:06:52.442643+00:00",
+    "last_checked_at": "2026-12-05T23:10:44.495492+00:00",
     "rug_flag": false
   },
   {
@@ -13422,7 +13422,7 @@
     "liquidity_usd": 12456.111556945118,
     "source_listed_at": "2026-12-04T16:55:01",
     "peak_liquidity_usd": 12456.111556945118,
-    "last_checked_at": "2026-12-05T07:33:19.860721+00:00",
+    "last_checked_at": "2026-12-05T23:10:44.495492+00:00",
     "rug_flag": false
   },
   {
@@ -13434,6 +13434,17 @@
     "source_listed_at": "2026-12-05T17:06:44",
     "peak_liquidity_usd": 69661.32117743792,
     "last_checked_at": "2026-12-05T17:06:52.442643+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-05T23:10:43.993509+00:00",
+    "address": "EnxcyM5p3EJvUHBXYDknhNuteJy6Dc7XC8iCkghWUCCv",
+    "symbol": "NOVA",
+    "name": "Nova",
+    "liquidity_usd": 11727.096791563737,
+    "source_listed_at": "2026-12-05T23:10:24",
+    "peak_liquidity_usd": 11727.096791563737,
+    "last_checked_at": "2026-12-05T23:10:44.495492+00:00",
     "rug_flag": false
   }
 ]
