@@ -13400,7 +13400,7 @@
     "liquidity_usd": 12865.579492296167,
     "source_listed_at": "2026-12-03T11:24:46",
     "peak_liquidity_usd": 12865.579492296167,
-    "last_checked_at": "2026-12-04T23:51:14.636539+00:00",
+    "last_checked_at": "2026-12-05T17:06:52.442643+00:00",
     "rug_flag": false
   },
   {
@@ -13411,7 +13411,7 @@
     "liquidity_usd": 0.0003864534393415742,
     "source_listed_at": "2026-12-04T16:55:05",
     "peak_liquidity_usd": 56836.1144203062,
-    "last_checked_at": "2026-12-05T07:33:19.860721+00:00",
+    "last_checked_at": "2026-12-05T17:06:52.442643+00:00",
     "rug_flag": true
   },
   {
@@ -13423,6 +13423,17 @@
     "source_listed_at": "2026-12-04T16:55:01",
     "peak_liquidity_usd": 12456.111556945118,
     "last_checked_at": "2026-12-05T07:33:19.860721+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-05T17:06:52.057149+00:00",
+    "address": "FCS8XspzVjTqxjb6YrC1RHvWgPqsAb49r9bi5Nyrbonk",
+    "symbol": "DHURPHX",
+    "name": "DHURANDHAR PHOENIX\u26a1",
+    "liquidity_usd": 69661.32117743792,
+    "source_listed_at": "2026-12-05T17:06:44",
+    "peak_liquidity_usd": 69661.32117743792,
+    "last_checked_at": "2026-12-05T17:06:52.442643+00:00",
     "rug_flag": false
   }
 ]
