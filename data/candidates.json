@@ -13411,7 +13411,7 @@
     "liquidity_usd": 0.0003864534393415742,
     "source_listed_at": "2026-12-04T16:55:05",
     "peak_liquidity_usd": 56836.1144203062,
-    "last_checked_at": "2026-12-05T17:06:52.442643+00:00",
+    "last_checked_at": "2026-12-06T03:54:07.068387+00:00",
     "rug_flag": true
   },
   {
@@ -13433,7 +13433,7 @@
     "liquidity_usd": 69661.32117743792,
     "source_listed_at": "2026-12-05T17:06:44",
     "peak_liquidity_usd": 69661.32117743792,
-    "last_checked_at": "2026-12-05T17:06:52.442643+00:00",
+    "last_checked_at": "2026-12-06T03:54:07.068387+00:00",
     "rug_flag": false
   },
   {
@@ -13445,6 +13445,17 @@
     "source_listed_at": "2026-12-05T23:10:24",
     "peak_liquidity_usd": 11727.096791563737,
     "last_checked_at": "2026-12-05T23:10:44.495492+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-06T03:54:06.498787+00:00",
+    "address": "AGjwhPQ22VbjBoxZuYgJKS4dtJajVQsUBsf8gdkYYuaT",
+    "symbol": "CALL",
+    "name": "apeoncall",
+    "liquidity_usd": 10563.7423923596,
+    "source_listed_at": "2026-12-06T03:53:29",
+    "peak_liquidity_usd": 10563.7423923596,
+    "last_checked_at": "2026-12-06T03:54:07.068387+00:00",
     "rug_flag": false
   }
 ]
