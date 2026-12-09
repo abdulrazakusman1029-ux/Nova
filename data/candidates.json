@@ -13452,11 +13452,11 @@
     "address": "AGjwhPQ22VbjBoxZuYgJKS4dtJajVQsUBsf8gdkYYuaT",
     "symbol": "CALL",
     "name": "apeoncall",
-    "liquidity_usd": 10563.7423923596,
+    "liquidity_usd": 1.3290098100450138e-05,
     "source_listed_at": "2026-12-06T03:53:29",
     "peak_liquidity_usd": 10563.7423923596,
-    "last_checked_at": "2026-12-08T04:16:34.795451+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-09T02:30:49.743131+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-07T03:22:39.087714+00:00",
@@ -13466,7 +13466,7 @@
     "liquidity_usd": 26439.488243545213,
     "source_listed_at": "2026-12-07T03:22:27",
     "peak_liquidity_usd": 26439.488243545213,
-    "last_checked_at": "2026-12-08T04:16:34.795451+00:00",
+    "last_checked_at": "2026-12-09T02:30:49.743131+00:00",
     "rug_flag": false
   },
   {
@@ -13477,7 +13477,7 @@
     "liquidity_usd": 7.077363441049703e-07,
     "source_listed_at": "2026-12-07T03:22:05",
     "peak_liquidity_usd": 15990.700358136952,
-    "last_checked_at": "2026-12-08T16:35:13.521353+00:00",
+    "last_checked_at": "2026-12-09T02:30:49.743131+00:00",
     "rug_flag": true
   },
   {
