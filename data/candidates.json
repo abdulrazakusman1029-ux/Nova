@@ -13496,11 +13496,11 @@
     "address": "FVG6SU3EygQqaEYtnr9AiGpcZRGDCMPowjc1rkXnkVtf",
     "symbol": "Democat",
     "name": "Democat",
-    "liquidity_usd": 23036.83224961202,
+    "liquidity_usd": 0.010663903067189024,
     "source_listed_at": "2026-12-10T06:47:26",
     "peak_liquidity_usd": 23036.83224961202,
-    "last_checked_at": "2026-12-10T06:47:38.178762+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-10T23:59:48.603996+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-10T06:47:37.612715+00:00",
@@ -13510,7 +13510,7 @@
     "liquidity_usd": 6827.411169049006,
     "source_listed_at": "2026-12-10T06:47:17",
     "peak_liquidity_usd": 6827.411169049006,
-    "last_checked_at": "2026-12-10T06:47:38.178762+00:00",
+    "last_checked_at": "2026-12-10T23:59:48.603996+00:00",
     "rug_flag": false
   },
   {
@@ -13521,7 +13521,7 @@
     "liquidity_usd": 24341.180991882207,
     "source_listed_at": "2026-12-10T06:47:09",
     "peak_liquidity_usd": 24341.180991882207,
-    "last_checked_at": "2026-12-10T06:47:38.178762+00:00",
+    "last_checked_at": "2026-12-10T23:59:48.603996+00:00",
     "rug_flag": false
   }
 ]
