@@ -13490,5 +13490,38 @@
     "peak_liquidity_usd": 15746.95479281698,
     "last_checked_at": "2026-12-09T16:26:31.535297+00:00",
     "rug_flag": true
+  },
+  {
+    "discovered_at": "2026-12-10T06:47:37.612698+00:00",
+    "address": "FVG6SU3EygQqaEYtnr9AiGpcZRGDCMPowjc1rkXnkVtf",
+    "symbol": "Democat",
+    "name": "Democat",
+    "liquidity_usd": 23036.83224961202,
+    "source_listed_at": "2026-12-10T06:47:26",
+    "peak_liquidity_usd": 23036.83224961202,
+    "last_checked_at": "2026-12-10T06:47:38.178762+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-10T06:47:37.612715+00:00",
+    "address": "ARu1qMV64BjN1pgGgvbo2VcvtbAmt7BmDvjyAoYaF4jH",
+    "symbol": "TWO",
+    "name": "TwoStrangers",
+    "liquidity_usd": 6827.411169049006,
+    "source_listed_at": "2026-12-10T06:47:17",
+    "peak_liquidity_usd": 6827.411169049006,
+    "last_checked_at": "2026-12-10T06:47:38.178762+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-10T06:47:37.612719+00:00",
+    "address": "4n2QsWNpd9F9rapcYYz7iBuRS1bmuNfzbwMPZbkvwwsW",
+    "symbol": "\u56e2\u7ed3",
+    "name": "\u56e2\u7ed3\u5c31\u662f\u529b\u91cf",
+    "liquidity_usd": 24341.180991882207,
+    "source_listed_at": "2026-12-10T06:47:09",
+    "peak_liquidity_usd": 24341.180991882207,
+    "last_checked_at": "2026-12-10T06:47:38.178762+00:00",
+    "rug_flag": false
   }
 ]
