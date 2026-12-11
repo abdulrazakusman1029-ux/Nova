@@ -13499,7 +13499,7 @@
     "liquidity_usd": 0.010663903067189024,
     "source_listed_at": "2026-12-10T06:47:26",
     "peak_liquidity_usd": 23036.83224961202,
-    "last_checked_at": "2026-12-10T23:59:48.603996+00:00",
+    "last_checked_at": "2026-12-11T14:55:26.960148+00:00",
     "rug_flag": true
   },
   {
@@ -13510,7 +13510,7 @@
     "liquidity_usd": 6827.411169049006,
     "source_listed_at": "2026-12-10T06:47:17",
     "peak_liquidity_usd": 6827.411169049006,
-    "last_checked_at": "2026-12-10T23:59:48.603996+00:00",
+    "last_checked_at": "2026-12-11T14:55:26.960148+00:00",
     "rug_flag": false
   },
   {
@@ -13522,6 +13522,17 @@
     "source_listed_at": "2026-12-10T06:47:09",
     "peak_liquidity_usd": 24341.180991882207,
     "last_checked_at": "2026-12-10T23:59:48.603996+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-11T14:55:26.389203+00:00",
+    "address": "7b3iCNBrHDuywCVjejvxe4cKcqYUTMujck9suZ7jAPt9",
+    "symbol": "CHULO",
+    "name": "Chulo",
+    "liquidity_usd": 10811.15629126756,
+    "source_listed_at": "2026-12-11T14:54:47",
+    "peak_liquidity_usd": 10811.15629126756,
+    "last_checked_at": "2026-12-11T14:55:26.960148+00:00",
     "rug_flag": false
   }
 ]
