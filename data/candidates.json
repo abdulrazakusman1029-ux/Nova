@@ -13499,7 +13499,7 @@
     "liquidity_usd": 0.010663903067189024,
     "source_listed_at": "2026-12-10T06:47:26",
     "peak_liquidity_usd": 23036.83224961202,
-    "last_checked_at": "2026-12-12T07:38:37.887001+00:00",
+    "last_checked_at": "2026-12-12T23:58:56.917934+00:00",
     "rug_flag": true
   },
   {
@@ -13507,11 +13507,11 @@
     "address": "ARu1qMV64BjN1pgGgvbo2VcvtbAmt7BmDvjyAoYaF4jH",
     "symbol": "TWO",
     "name": "TwoStrangers",
-    "liquidity_usd": 6827.411169049006,
+    "liquidity_usd": 1.2729863068496272e-06,
     "source_listed_at": "2026-12-10T06:47:17",
     "peak_liquidity_usd": 6827.411169049006,
-    "last_checked_at": "2026-12-11T14:55:26.960148+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-12T23:58:56.917934+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-10T06:47:37.612719+00:00",
@@ -13532,7 +13532,7 @@
     "liquidity_usd": 10811.15629126756,
     "source_listed_at": "2026-12-11T14:54:47",
     "peak_liquidity_usd": 10811.15629126756,
-    "last_checked_at": "2026-12-11T14:55:26.960148+00:00",
+    "last_checked_at": "2026-12-12T23:58:56.917934+00:00",
     "rug_flag": false
   },
   {
