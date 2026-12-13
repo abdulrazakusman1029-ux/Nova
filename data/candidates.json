@@ -13532,7 +13532,7 @@
     "liquidity_usd": 10811.15629126756,
     "source_listed_at": "2026-12-11T14:54:47",
     "peak_liquidity_usd": 10811.15629126756,
-    "last_checked_at": "2026-12-12T23:58:56.917934+00:00",
+    "last_checked_at": "2026-12-13T13:14:47.700355+00:00",
     "rug_flag": false
   },
   {
@@ -13543,7 +13543,18 @@
     "liquidity_usd": 26603.947819698034,
     "source_listed_at": "2026-12-12T07:38:03",
     "peak_liquidity_usd": 26603.947819698034,
-    "last_checked_at": "2026-12-12T07:38:37.887001+00:00",
+    "last_checked_at": "2026-12-13T13:14:47.700355+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-13T13:14:47.201471+00:00",
+    "address": "EM14Eb5EyJTK1PK5eHhsvVsKNMeLtv5NpCqQBB4s5Fpm",
+    "symbol": "\u9ec4\u7f8a",
+    "name": "HY",
+    "liquidity_usd": 23409.820565675524,
+    "source_listed_at": "2026-12-13T13:14:21",
+    "peak_liquidity_usd": 23409.820565675524,
+    "last_checked_at": "2026-12-13T13:14:47.700355+00:00",
     "rug_flag": false
   }
 ]
