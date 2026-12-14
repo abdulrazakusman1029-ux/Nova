@@ -13543,7 +13543,7 @@
     "liquidity_usd": 26603.947819698034,
     "source_listed_at": "2026-12-12T07:38:03",
     "peak_liquidity_usd": 26603.947819698034,
-    "last_checked_at": "2026-12-13T13:14:47.700355+00:00",
+    "last_checked_at": "2026-12-14T22:23:41.803264+00:00",
     "rug_flag": false
   },
   {
@@ -13554,7 +13554,7 @@
     "liquidity_usd": 23409.820565675524,
     "source_listed_at": "2026-12-13T13:14:21",
     "peak_liquidity_usd": 23409.820565675524,
-    "last_checked_at": "2026-12-13T13:14:47.700355+00:00",
+    "last_checked_at": "2026-12-14T22:23:41.803264+00:00",
     "rug_flag": false
   },
   {
@@ -13577,6 +13577,17 @@
     "source_listed_at": "2026-12-14T04:58:51",
     "peak_liquidity_usd": 75610.8919315348,
     "last_checked_at": "2026-12-14T04:59:09.381178+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-14T22:23:41.369856+00:00",
+    "address": "35mw1bxmCYu9djBZPVnCQarXLLp8Eh2GJBw7spZSMLjg",
+    "symbol": "Tetris",
+    "name": "Tetris",
+    "liquidity_usd": 10339.160880490648,
+    "source_listed_at": "2026-12-14T22:23:28",
+    "peak_liquidity_usd": 10339.160880490648,
+    "last_checked_at": "2026-12-14T22:23:41.803264+00:00",
     "rug_flag": false
   }
 ]
