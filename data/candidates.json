@@ -13532,7 +13532,7 @@
     "liquidity_usd": 10811.15629126756,
     "source_listed_at": "2026-12-11T14:54:47",
     "peak_liquidity_usd": 10811.15629126756,
-    "last_checked_at": "2026-12-13T13:14:47.700355+00:00",
+    "last_checked_at": "2026-12-14T04:59:09.381178+00:00",
     "rug_flag": false
   },
   {
@@ -13555,6 +13555,28 @@
     "source_listed_at": "2026-12-13T13:14:21",
     "peak_liquidity_usd": 23409.820565675524,
     "last_checked_at": "2026-12-13T13:14:47.700355+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-14T04:59:08.737577+00:00",
+    "address": "7p1WZMyuNLyNtxvAz1syp5vtisKAqzPQNm2xxB55zx5k",
+    "symbol": "Higher",
+    "name": "Fuck You Higher",
+    "liquidity_usd": 32401.912162201672,
+    "source_listed_at": "2026-12-14T04:58:52",
+    "peak_liquidity_usd": 32401.912162201672,
+    "last_checked_at": "2026-12-14T04:59:09.381178+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-14T04:59:08.737596+00:00",
+    "address": "7sYy39ZNC4dJKRo5CdzZ2x5zS9DKMLHsDchEyTKdbonk",
+    "symbol": "Frbat",
+    "name": "Frostpunk Battery",
+    "liquidity_usd": 75610.8919315348,
+    "source_listed_at": "2026-12-14T04:58:51",
+    "peak_liquidity_usd": 75610.8919315348,
+    "last_checked_at": "2026-12-14T04:59:09.381178+00:00",
     "rug_flag": false
   }
 ]
