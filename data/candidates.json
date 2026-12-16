@@ -13587,7 +13587,29 @@
     "liquidity_usd": 10339.160880490648,
     "source_listed_at": "2026-12-14T22:23:28",
     "peak_liquidity_usd": 10339.160880490648,
-    "last_checked_at": "2026-12-14T22:23:41.803264+00:00",
+    "last_checked_at": "2026-12-16T07:59:43.190349+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-16T07:59:42.750915+00:00",
+    "address": "ESTa5gF8c59mDr44Z9PTYLLxSuFc2GroYSACL5wcYQPP",
+    "symbol": "Tommie",
+    "name": "Punch Cat",
+    "liquidity_usd": 9464.888166810308,
+    "source_listed_at": "2026-12-16T07:59:28",
+    "peak_liquidity_usd": 9464.888166810308,
+    "last_checked_at": "2026-12-16T07:59:43.190349+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-16T07:59:42.750932+00:00",
+    "address": "4VpqWdNsfZMqCXrZbuH7Qv8LfqqWFZFdru6pfBFtgiZJ",
+    "symbol": "BROK",
+    "name": "BROK",
+    "liquidity_usd": 18630.558150413464,
+    "source_listed_at": "2026-12-16T07:59:18",
+    "peak_liquidity_usd": 18630.558150413464,
+    "last_checked_at": "2026-12-16T07:59:43.190349+00:00",
     "rug_flag": false
   }
 ]
