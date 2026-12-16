@@ -13611,5 +13611,38 @@
     "peak_liquidity_usd": 18630.558150413464,
     "last_checked_at": "2026-12-16T07:59:43.190349+00:00",
     "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-16T18:53:16.221340+00:00",
+    "address": "3PWVsEa3fT5L4h15LTkpNtBSuZz1F96NPopaPq3Fbonk",
+    "symbol": "USDTH",
+    "name": "USDT THRONE",
+    "liquidity_usd": 65147.963115595725,
+    "source_listed_at": "2026-12-16T18:53:01",
+    "peak_liquidity_usd": 65147.963115595725,
+    "last_checked_at": "2026-12-16T18:53:16.613470+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-16T18:53:16.221362+00:00",
+    "address": "CFeAEx6NRHCo8gM1XptDr4wb8fD5Ao9qWbTBGSWwQxsq",
+    "symbol": "SKYNET",
+    "name": "Skynet",
+    "liquidity_usd": 21650.860329821353,
+    "source_listed_at": "2026-12-16T18:52:57",
+    "peak_liquidity_usd": 21650.860329821353,
+    "last_checked_at": "2026-12-16T18:53:16.613470+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-16T18:53:16.221369+00:00",
+    "address": "8tqtX2fM8cTRQtW2WVgn92qnp5BnzuVs2o97sSUUdYqT",
+    "symbol": "cbBTC",
+    "name": "Coinbase Wrapped BTC",
+    "liquidity_usd": 22324.88653054047,
+    "source_listed_at": "2026-12-16T18:52:51",
+    "peak_liquidity_usd": 22324.88653054047,
+    "last_checked_at": "2026-12-16T18:53:16.613470+00:00",
+    "rug_flag": false
   }
 ]
