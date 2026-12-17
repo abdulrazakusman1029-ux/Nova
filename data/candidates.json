@@ -13562,10 +13562,10 @@
     "address": "7p1WZMyuNLyNtxvAz1syp5vtisKAqzPQNm2xxB55zx5k",
     "symbol": "Higher",
     "name": "Fuck You Higher",
-    "liquidity_usd": 6.218197530430418e-05,
+    "liquidity_usd": 6.294454974514943e-05,
     "source_listed_at": "2026-12-14T04:58:52",
     "peak_liquidity_usd": 32401.912162201672,
-    "last_checked_at": "2026-12-15T16:42:30.157116+00:00",
+    "last_checked_at": "2026-12-17T00:53:38.975374+00:00",
     "rug_flag": true
   },
   {
@@ -13576,7 +13576,7 @@
     "liquidity_usd": 0.003018496071779039,
     "source_listed_at": "2026-12-14T04:58:51",
     "peak_liquidity_usd": 75610.8919315348,
-    "last_checked_at": "2026-12-15T16:42:30.157116+00:00",
+    "last_checked_at": "2026-12-17T00:53:38.975374+00:00",
     "rug_flag": true
   },
   {
@@ -13587,7 +13587,7 @@
     "liquidity_usd": 10339.160880490648,
     "source_listed_at": "2026-12-14T22:23:28",
     "peak_liquidity_usd": 10339.160880490648,
-    "last_checked_at": "2026-12-16T07:59:43.190349+00:00",
+    "last_checked_at": "2026-12-17T00:53:38.975374+00:00",
     "rug_flag": false
   },
   {
