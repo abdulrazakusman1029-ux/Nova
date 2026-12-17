@@ -13598,7 +13598,7 @@
     "liquidity_usd": 9464.888166810308,
     "source_listed_at": "2026-12-16T07:59:28",
     "peak_liquidity_usd": 9464.888166810308,
-    "last_checked_at": "2026-12-16T07:59:43.190349+00:00",
+    "last_checked_at": "2026-12-17T07:10:17.143937+00:00",
     "rug_flag": false
   },
   {
@@ -13609,7 +13609,7 @@
     "liquidity_usd": 18630.558150413464,
     "source_listed_at": "2026-12-16T07:59:18",
     "peak_liquidity_usd": 18630.558150413464,
-    "last_checked_at": "2026-12-16T07:59:43.190349+00:00",
+    "last_checked_at": "2026-12-17T07:10:17.143937+00:00",
     "rug_flag": false
   },
   {
@@ -13643,6 +13643,17 @@
     "source_listed_at": "2026-12-16T18:52:51",
     "peak_liquidity_usd": 22324.88653054047,
     "last_checked_at": "2026-12-16T18:53:16.613470+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-17T07:10:01.780667+00:00",
+    "address": "HiGm2qzddSSgDYSoSevYfPVM9GxMviWc2L1SQdj2G7Ra",
+    "symbol": "TOYS",
+    "name": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
+    "liquidity_usd": 20521.585005128254,
+    "source_listed_at": "2026-12-17T07:09:30",
+    "peak_liquidity_usd": 20521.585005128254,
+    "last_checked_at": "2026-12-17T07:10:17.143937+00:00",
     "rug_flag": false
   }
 ]
