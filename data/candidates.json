@@ -13595,11 +13595,11 @@
     "address": "ESTa5gF8c59mDr44Z9PTYLLxSuFc2GroYSACL5wcYQPP",
     "symbol": "Tommie",
     "name": "Punch Cat",
-    "liquidity_usd": 9464.888166810308,
+    "liquidity_usd": 1.7617624027506056e-07,
     "source_listed_at": "2026-12-16T07:59:28",
     "peak_liquidity_usd": 9464.888166810308,
-    "last_checked_at": "2026-12-17T07:10:17.143937+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-17T23:35:01.169221+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-16T07:59:42.750932+00:00",
@@ -13609,7 +13609,7 @@
     "liquidity_usd": 18630.558150413464,
     "source_listed_at": "2026-12-16T07:59:18",
     "peak_liquidity_usd": 18630.558150413464,
-    "last_checked_at": "2026-12-17T07:10:17.143937+00:00",
+    "last_checked_at": "2026-12-17T23:35:01.169221+00:00",
     "rug_flag": false
   },
   {
@@ -13653,7 +13653,7 @@
     "liquidity_usd": 20521.585005128254,
     "source_listed_at": "2026-12-17T07:09:30",
     "peak_liquidity_usd": 20521.585005128254,
-    "last_checked_at": "2026-12-17T07:10:17.143937+00:00",
+    "last_checked_at": "2026-12-17T23:35:01.169221+00:00",
     "rug_flag": false
   },
   {
