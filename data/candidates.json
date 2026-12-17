@@ -13631,7 +13631,7 @@
     "liquidity_usd": 21650.860329821353,
     "source_listed_at": "2026-12-16T18:52:57",
     "peak_liquidity_usd": 21650.860329821353,
-    "last_checked_at": "2026-12-16T18:53:16.613470+00:00",
+    "last_checked_at": "2026-12-17T19:41:32.066172+00:00",
     "rug_flag": false
   },
   {
@@ -13642,7 +13642,7 @@
     "liquidity_usd": 22324.88653054047,
     "source_listed_at": "2026-12-16T18:52:51",
     "peak_liquidity_usd": 22324.88653054047,
-    "last_checked_at": "2026-12-16T18:53:16.613470+00:00",
+    "last_checked_at": "2026-12-17T19:41:32.066172+00:00",
     "rug_flag": false
   },
   {
@@ -13676,6 +13676,17 @@
     "source_listed_at": "2026-12-17T14:16:24",
     "peak_liquidity_usd": 10927.628917724447,
     "last_checked_at": "2026-12-17T14:16:52.473599+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-17T19:41:31.528078+00:00",
+    "address": "54wgJuJcxdD1HQhYRZaJAP7Gp8KoGyp58LVpzxN7ojeJ",
+    "symbol": "NEKO",
+    "name": "Nekocoin",
+    "liquidity_usd": 17586.870491163223,
+    "source_listed_at": "2026-12-17T19:41:24",
+    "peak_liquidity_usd": 17586.870491163223,
+    "last_checked_at": "2026-12-17T19:41:32.066172+00:00",
     "rug_flag": false
   }
 ]
