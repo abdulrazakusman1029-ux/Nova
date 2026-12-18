@@ -13653,7 +13653,7 @@
     "liquidity_usd": 20521.585005128254,
     "source_listed_at": "2026-12-17T07:09:30",
     "peak_liquidity_usd": 20521.585005128254,
-    "last_checked_at": "2026-12-17T23:35:01.169221+00:00",
+    "last_checked_at": "2026-12-18T21:05:28.885322+00:00",
     "rug_flag": false
   },
   {
@@ -13699,5 +13699,27 @@
     "peak_liquidity_usd": 12605.947260231806,
     "last_checked_at": "2026-12-18T16:45:34.762528+00:00",
     "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-18T21:05:28.555316+00:00",
+    "address": "Du6cdhZD93aDTpPXT5zEgC3hQ3hBwK1Ct3bDbDUt5CKC",
+    "symbol": "DARIO",
+    "name": "DARIO",
+    "liquidity_usd": 10356.281929069373,
+    "source_listed_at": "2026-12-18T21:05:17",
+    "peak_liquidity_usd": 10356.498535972454,
+    "last_checked_at": "2026-12-18T21:05:28.885322+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-18T21:05:28.555334+00:00",
+    "address": "7BKcChtTEu1wXsoRGP8jRhE9xkqjNk4MqZ3vyNmemjW7",
+    "symbol": "TWO",
+    "name": "TwoStrangers",
+    "liquidity_usd": 0.2480414767635009,
+    "source_listed_at": "2026-12-18T21:05:07",
+    "peak_liquidity_usd": 12124.31765388988,
+    "last_checked_at": "2026-12-18T21:05:28.885322+00:00",
+    "rug_flag": true
   }
 ]
