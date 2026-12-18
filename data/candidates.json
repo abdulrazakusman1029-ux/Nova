@@ -13617,11 +13617,11 @@
     "address": "3PWVsEa3fT5L4h15LTkpNtBSuZz1F96NPopaPq3Fbonk",
     "symbol": "USDTH",
     "name": "USDT THRONE",
-    "liquidity_usd": 65147.963115595725,
+    "liquidity_usd": 0.004048464088629446,
     "source_listed_at": "2026-12-16T18:53:01",
     "peak_liquidity_usd": 65147.963115595725,
-    "last_checked_at": "2026-12-17T14:16:52.473599+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-18T05:08:21.036097+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-16T18:53:16.221362+00:00",
@@ -13661,11 +13661,11 @@
     "address": "9hUR2NhXBYeoCjdaa7q45hzVPuwDsf2kfJK12zpTKcGa",
     "symbol": "Paul",
     "name": "Paul",
-    "liquidity_usd": 22159.310980256774,
+    "liquidity_usd": 6.098227172403097e-06,
     "source_listed_at": "2026-12-17T14:16:49",
     "peak_liquidity_usd": 22159.310980256774,
-    "last_checked_at": "2026-12-17T14:16:52.473599+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-18T05:08:21.036097+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-17T14:16:52.049798+00:00",
@@ -13675,7 +13675,7 @@
     "liquidity_usd": 10927.628917724447,
     "source_listed_at": "2026-12-17T14:16:24",
     "peak_liquidity_usd": 10927.628917724447,
-    "last_checked_at": "2026-12-17T14:16:52.473599+00:00",
+    "last_checked_at": "2026-12-18T05:08:21.036097+00:00",
     "rug_flag": false
   },
   {
