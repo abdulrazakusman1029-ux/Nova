@@ -13598,7 +13598,7 @@
     "liquidity_usd": 1.7617624027506056e-07,
     "source_listed_at": "2026-12-16T07:59:28",
     "peak_liquidity_usd": 9464.888166810308,
-    "last_checked_at": "2026-12-17T23:35:01.169221+00:00",
+    "last_checked_at": "2026-12-18T16:45:34.762528+00:00",
     "rug_flag": true
   },
   {
@@ -13609,7 +13609,7 @@
     "liquidity_usd": 18630.558150413464,
     "source_listed_at": "2026-12-16T07:59:18",
     "peak_liquidity_usd": 18630.558150413464,
-    "last_checked_at": "2026-12-17T23:35:01.169221+00:00",
+    "last_checked_at": "2026-12-18T16:45:34.762528+00:00",
     "rug_flag": false
   },
   {
@@ -13687,6 +13687,17 @@
     "source_listed_at": "2026-12-17T19:41:24",
     "peak_liquidity_usd": 17586.870491163223,
     "last_checked_at": "2026-12-18T11:12:44.876558+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-18T16:45:34.302340+00:00",
+    "address": "3Z3C9XkSaJTmukhaziKc9TuSY2PhvHarAX1dxTpjNnVw",
+    "symbol": "BABYPINO",
+    "name": "BabyPino",
+    "liquidity_usd": 12605.947260231806,
+    "source_listed_at": "2026-12-18T16:45:01",
+    "peak_liquidity_usd": 12605.947260231806,
+    "last_checked_at": "2026-12-18T16:45:34.762528+00:00",
     "rug_flag": false
   }
 ]

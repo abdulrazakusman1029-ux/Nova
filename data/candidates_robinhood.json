@@ -71648,14 +71648,14 @@
     "last_checked_at": "2026-12-17T14:16:53.533266+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 34,
+      "risk_score": 29,
       "momentum": "Steady",
       "depth_tier": "Early",
       "conditions_met": 4,
       "conditions_total": 4,
       "verdict": "Holding steady",
       "verdict_tone": "good",
-      "pattern_outcome": "undetermined",
+      "pattern_outcome": "faded",
       "pattern_score": null,
       "pattern_label": "Not enough resolved history yet to compare against"
     }
@@ -71722,14 +71722,14 @@
     "last_checked_at": "2026-12-17T14:16:53.533266+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 5,
+      "risk_score": 3,
       "momentum": "Steady",
       "depth_tier": "Established",
       "conditions_met": 4,
       "conditions_total": 4,
       "verdict": "Holding steady",
       "verdict_tone": "good",
-      "pattern_outcome": "undetermined",
+      "pattern_outcome": "faded",
       "pattern_score": null,
       "pattern_label": "Not enough resolved history yet to compare against"
     }
@@ -71759,14 +71759,14 @@
     "last_checked_at": "2026-12-17T14:16:53.533266+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 31,
+      "risk_score": 26,
       "momentum": "Steady",
       "depth_tier": "Early",
       "conditions_met": 4,
       "conditions_total": 4,
       "verdict": "Holding steady",
       "verdict_tone": "good",
-      "pattern_outcome": "undetermined",
+      "pattern_outcome": "faded",
       "pattern_score": null,
       "pattern_label": "Not enough resolved history yet to compare against"
     }
@@ -71888,15 +71888,15 @@
         "liquidity_usd": 127581.323262795
       }
     ],
-    "last_checked_at": "",
+    "last_checked_at": "2026-12-18T16:45:35.635522+00:00",
     "rug_flag": false,
     "analysis": {
       "risk_score": 5,
-      "momentum": "Too new to tell",
+      "momentum": "Steady",
       "depth_tier": "Building",
       "conditions_met": 4,
       "conditions_total": 4,
-      "verdict": "Clean so far, too early to call",
+      "verdict": "Holding steady",
       "verdict_tone": "good",
       "pattern_outcome": "undetermined",
       "pattern_score": null,
@@ -71911,7 +71911,7 @@
     "token_address": "",
     "symbol": "VECEL / WETH 0.01%",
     "name": "VECEL / WETH 0.01%",
-    "liquidity_usd": 7426.818,
+    "liquidity_usd": 0.0,
     "pool_created_at": "2026-12-17T19:36:46Z",
     "peak_liquidity_usd": 7426.818,
     "first_liquidity_usd": 7426.818,
@@ -71919,19 +71919,23 @@
       {
         "at": "2026-12-17T19:41:32.867637+00:00",
         "liquidity_usd": 7426.818
+      },
+      {
+        "at": "2026-12-18T16:45:35.635522+00:00",
+        "liquidity_usd": 0.0
       }
     ],
-    "last_checked_at": "",
-    "rug_flag": false,
+    "last_checked_at": "2026-12-18T16:45:35.635522+00:00",
+    "rug_flag": true,
     "analysis": {
-      "risk_score": 38,
-      "momentum": "Too new to tell",
+      "risk_score": 97,
+      "momentum": "Collapsed",
       "depth_tier": "Nascent",
-      "conditions_met": 3,
+      "conditions_met": 0,
       "conditions_total": 4,
-      "verdict": "Mixed signals",
-      "verdict_tone": "warning",
-      "pattern_outcome": "undetermined",
+      "verdict": "Flagged \u2014 liquidity collapsed",
+      "verdict_tone": "critical",
+      "pattern_outcome": "rugged",
       "pattern_score": null,
       "pattern_label": "Not enough resolved history yet to compare against"
     }
@@ -72537,7 +72541,7 @@
     "last_checked_at": "2026-12-18T11:12:46.373197+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 52,
+      "risk_score": 44,
       "momentum": "Steady",
       "depth_tier": "Nascent",
       "conditions_met": 3,
@@ -72574,7 +72578,7 @@
     "last_checked_at": "2026-12-18T11:12:46.373197+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 34,
+      "risk_score": 26,
       "momentum": "Steady",
       "depth_tier": "Building",
       "conditions_met": 4,
@@ -72611,7 +72615,7 @@
     "last_checked_at": "2026-12-18T11:12:46.373197+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 20,
+      "risk_score": 12,
       "momentum": "Steady",
       "depth_tier": "Established",
       "conditions_met": 4,
@@ -72648,10 +72652,121 @@
     "last_checked_at": "2026-12-18T11:12:46.373197+00:00",
     "rug_flag": false,
     "analysis": {
-      "risk_score": 45,
+      "risk_score": 37,
       "momentum": "Steady",
       "depth_tier": "Early",
       "conditions_met": 4,
+      "conditions_total": 4,
+      "verdict": "Mixed signals",
+      "verdict_tone": "warning",
+      "pattern_outcome": "undetermined",
+      "pattern_score": null,
+      "pattern_label": "Not enough resolved history yet to compare against"
+    }
+  },
+  {
+    "discovered_at": "2026-12-18T16:45:35.305947+00:00",
+    "chain": "robinhood",
+    "dex": "long-xyz",
+    "address": "0xef3eeed25afb8060c184f140b6e364359b776f24a7c2391f221e08930099b29d",
+    "token_address": "",
+    "symbol": "RICEBALL / GOOGL",
+    "name": "RICEBALL / GOOGL",
+    "liquidity_usd": 20103.5207,
+    "pool_created_at": "2026-12-18T16:41:04Z",
+    "peak_liquidity_usd": 20103.5207,
+    "first_liquidity_usd": 20103.5207,
+    "liquidity_history": [
+      {
+        "at": "2026-12-18T16:45:35.305947+00:00",
+        "liquidity_usd": 20103.5207
+      },
+      {
+        "at": "2026-12-18T16:45:35.635522+00:00",
+        "liquidity_usd": 20103.5207
+      }
+    ],
+    "last_checked_at": "2026-12-18T16:45:35.635522+00:00",
+    "rug_flag": false,
+    "analysis": {
+      "risk_score": 48,
+      "momentum": "Steady",
+      "depth_tier": "Early",
+      "conditions_met": 4,
+      "conditions_total": 4,
+      "verdict": "Mixed signals",
+      "verdict_tone": "warning",
+      "pattern_outcome": "undetermined",
+      "pattern_score": null,
+      "pattern_label": "Not enough resolved history yet to compare against"
+    }
+  },
+  {
+    "discovered_at": "2026-12-18T16:45:35.305991+00:00",
+    "chain": "robinhood",
+    "dex": "uniswap-v2-robinhood",
+    "address": "0x2d60fe6a86f1ff55c89badce97d074fbc5d2a720",
+    "token_address": "",
+    "symbol": "Pnut / WETH",
+    "name": "Pnut / WETH",
+    "liquidity_usd": 186861.2543,
+    "pool_created_at": "2026-12-18T16:30:47Z",
+    "peak_liquidity_usd": 186861.2543,
+    "first_liquidity_usd": 186861.2543,
+    "liquidity_history": [
+      {
+        "at": "2026-12-18T16:45:35.305991+00:00",
+        "liquidity_usd": 186861.2543
+      },
+      {
+        "at": "2026-12-18T16:45:35.635522+00:00",
+        "liquidity_usd": 186861.2543
+      }
+    ],
+    "last_checked_at": "2026-12-18T16:45:35.635522+00:00",
+    "rug_flag": false,
+    "analysis": {
+      "risk_score": 20,
+      "momentum": "Steady",
+      "depth_tier": "Established",
+      "conditions_met": 4,
+      "conditions_total": 4,
+      "verdict": "Holding steady",
+      "verdict_tone": "good",
+      "pattern_outcome": "undetermined",
+      "pattern_score": null,
+      "pattern_label": "Not enough resolved history yet to compare against"
+    }
+  },
+  {
+    "discovered_at": "2026-12-18T16:45:35.306002+00:00",
+    "chain": "robinhood",
+    "dex": "clanker-robinhood",
+    "address": "0x094e0cdb3d8058db45fad049f9e6da17445238e0c6b70a5292afa03cfaa11b28",
+    "token_address": "",
+    "symbol": "MRVLAD / WETH",
+    "name": "MRVLAD / WETH",
+    "liquidity_usd": 14734.591,
+    "pool_created_at": "2026-12-18T16:29:27Z",
+    "peak_liquidity_usd": 14734.591,
+    "first_liquidity_usd": 14734.591,
+    "liquidity_history": [
+      {
+        "at": "2026-12-18T16:45:35.306002+00:00",
+        "liquidity_usd": 14734.591
+      },
+      {
+        "at": "2026-12-18T16:45:35.635522+00:00",
+        "liquidity_usd": 14734.591
+      }
+    ],
+    "last_checked_at": "2026-12-18T16:45:35.635522+00:00",
+    "rug_flag": false,
+    "analysis": {
+      "risk_score": 50,
+      "momentum": "Steady",
+      "depth_tier": "Nascent",
+      "conditions_met": 3,
       "conditions_total": 4,
       "verdict": "Mixed signals",
       "verdict_tone": "warning",
