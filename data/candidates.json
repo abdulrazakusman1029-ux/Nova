@@ -13628,11 +13628,11 @@
     "address": "CFeAEx6NRHCo8gM1XptDr4wb8fD5Ao9qWbTBGSWwQxsq",
     "symbol": "SKYNET",
     "name": "Skynet",
-    "liquidity_usd": 21650.860329821353,
+    "liquidity_usd": 0.00026984917013648277,
     "source_listed_at": "2026-12-16T18:52:57",
     "peak_liquidity_usd": 21650.860329821353,
-    "last_checked_at": "2026-12-17T19:41:32.066172+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-18T11:12:44.876558+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-16T18:53:16.221369+00:00",
@@ -13642,7 +13642,7 @@
     "liquidity_usd": 22324.88653054047,
     "source_listed_at": "2026-12-16T18:52:51",
     "peak_liquidity_usd": 22324.88653054047,
-    "last_checked_at": "2026-12-17T19:41:32.066172+00:00",
+    "last_checked_at": "2026-12-18T11:12:44.876558+00:00",
     "rug_flag": false
   },
   {
@@ -13686,7 +13686,7 @@
     "liquidity_usd": 17586.870491163223,
     "source_listed_at": "2026-12-17T19:41:24",
     "peak_liquidity_usd": 17586.870491163223,
-    "last_checked_at": "2026-12-17T19:41:32.066172+00:00",
+    "last_checked_at": "2026-12-18T11:12:44.876558+00:00",
     "rug_flag": false
   }
 ]
