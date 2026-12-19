@@ -13631,7 +13631,7 @@
     "liquidity_usd": 0.00026984917013648277,
     "source_listed_at": "2026-12-16T18:52:57",
     "peak_liquidity_usd": 21650.860329821353,
-    "last_checked_at": "2026-12-18T11:12:44.876558+00:00",
+    "last_checked_at": "2026-12-19T06:07:08.891471+00:00",
     "rug_flag": true
   },
   {
@@ -13675,7 +13675,7 @@
     "liquidity_usd": 10927.628917724447,
     "source_listed_at": "2026-12-17T14:16:24",
     "peak_liquidity_usd": 10927.628917724447,
-    "last_checked_at": "2026-12-18T05:08:21.036097+00:00",
+    "last_checked_at": "2026-12-19T06:07:08.891471+00:00",
     "rug_flag": false
   },
   {
@@ -13731,6 +13731,17 @@
     "source_listed_at": "2026-12-19T00:22:55",
     "peak_liquidity_usd": 10581.213225400013,
     "last_checked_at": "2026-12-19T00:22:58.477776+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-19T06:07:08.458479+00:00",
+    "address": "6WxAG6KtgaFWq3p4Uz29qaBMEztwZrcXm8mVpmfDz5DX",
+    "symbol": "wCOIN",
+    "name": "Wrapped Coin",
+    "liquidity_usd": 34241.649564369196,
+    "source_listed_at": "2026-12-19T06:06:48",
+    "peak_liquidity_usd": 34241.649564369196,
+    "last_checked_at": "2026-12-19T06:07:08.891471+00:00",
     "rug_flag": false
   }
 ]
