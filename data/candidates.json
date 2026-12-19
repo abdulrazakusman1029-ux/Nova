@@ -13664,7 +13664,7 @@
     "liquidity_usd": 6.098227172403097e-06,
     "source_listed_at": "2026-12-17T14:16:49",
     "peak_liquidity_usd": 22159.310980256774,
-    "last_checked_at": "2026-12-19T00:22:58.477776+00:00",
+    "last_checked_at": "2026-12-19T20:13:05.110687+00:00",
     "rug_flag": true
   },
   {
@@ -13719,7 +13719,7 @@
     "liquidity_usd": 0.2480414767635009,
     "source_listed_at": "2026-12-18T21:05:07",
     "peak_liquidity_usd": 12124.31765388988,
-    "last_checked_at": "2026-12-18T21:05:28.885322+00:00",
+    "last_checked_at": "2026-12-19T20:13:05.110687+00:00",
     "rug_flag": true
   },
   {
@@ -13753,6 +13753,17 @@
     "source_listed_at": "2026-12-19T16:56:27",
     "peak_liquidity_usd": 79184.88499885672,
     "last_checked_at": "2026-12-19T16:56:44.287357+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-19T20:13:04.533979+00:00",
+    "address": "12Q4f5ywGbcHUqaT5CQZWgWgV8NZYZjNB9d4QStpXaye",
+    "symbol": "BAWK",
+    "name": "BAWK",
+    "liquidity_usd": 19506.56128475313,
+    "source_listed_at": "2026-12-19T20:12:46",
+    "peak_liquidity_usd": 19506.56128475313,
+    "last_checked_at": "2026-12-19T20:13:05.110687+00:00",
     "rug_flag": false
   }
 ]
