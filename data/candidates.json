@@ -13675,7 +13675,7 @@
     "liquidity_usd": 10927.628917724447,
     "source_listed_at": "2026-12-17T14:16:24",
     "peak_liquidity_usd": 10927.628917724447,
-    "last_checked_at": "2026-12-19T06:07:08.891471+00:00",
+    "last_checked_at": "2026-12-19T23:00:07.060553+00:00",
     "rug_flag": false
   },
   {
@@ -13727,11 +13727,11 @@
     "address": "DE4S1GLTMqsxFkbEkVe8ordCfYrjLiFfR1Tf1WYuFBBX",
     "symbol": "e/opt",
     "name": "effective optimism",
-    "liquidity_usd": 10581.213225400013,
+    "liquidity_usd": 3.7312473228743115e-06,
     "source_listed_at": "2026-12-19T00:22:55",
     "peak_liquidity_usd": 10581.213225400013,
-    "last_checked_at": "2026-12-19T00:22:58.477776+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-19T23:00:07.060553+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-19T06:07:08.458479+00:00",
@@ -13741,7 +13741,7 @@
     "liquidity_usd": 34241.649564369196,
     "source_listed_at": "2026-12-19T06:06:48",
     "peak_liquidity_usd": 34241.649564369196,
-    "last_checked_at": "2026-12-19T06:07:08.891471+00:00",
+    "last_checked_at": "2026-12-19T23:00:07.060553+00:00",
     "rug_flag": false
   },
   {
