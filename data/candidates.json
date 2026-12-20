@@ -13708,7 +13708,7 @@
     "liquidity_usd": 10356.281929069373,
     "source_listed_at": "2026-12-18T21:05:17",
     "peak_liquidity_usd": 10356.498535972454,
-    "last_checked_at": "2026-12-19T16:56:44.287357+00:00",
+    "last_checked_at": "2026-12-20T14:25:03.039289+00:00",
     "rug_flag": false
   },
   {
@@ -13774,7 +13774,7 @@
     "liquidity_usd": 11597.29402542314,
     "source_listed_at": "2026-12-20T07:57:39",
     "peak_liquidity_usd": 11597.29402542314,
-    "last_checked_at": "",
+    "last_checked_at": "2026-12-20T14:25:03.039289+00:00",
     "rug_flag": false
   },
   {
@@ -13808,6 +13808,17 @@
     "source_listed_at": "2026-12-20T07:57:10",
     "peak_liquidity_usd": 26505.12585823419,
     "last_checked_at": "2026-12-20T07:57:55.724074+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-20T14:25:02.583746+00:00",
+    "address": "E3bpyTBhnRcxjBdLaotvpn9AKZUs5KBjNgLQgLSiEpV6",
+    "symbol": "ANSEM",
+    "name": "Xmas Bernard",
+    "liquidity_usd": 26001.714366642453,
+    "source_listed_at": "2026-12-20T14:24:42",
+    "peak_liquidity_usd": 26001.714366642453,
+    "last_checked_at": "2026-12-20T14:25:03.039289+00:00",
     "rug_flag": false
   }
 ]
