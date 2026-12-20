@@ -13719,7 +13719,7 @@
     "liquidity_usd": 0.2480414767635009,
     "source_listed_at": "2026-12-18T21:05:07",
     "peak_liquidity_usd": 12124.31765388988,
-    "last_checked_at": "2026-12-19T20:13:05.110687+00:00",
+    "last_checked_at": "2026-12-20T19:15:56.059903+00:00",
     "rug_flag": true
   },
   {
@@ -13749,11 +13749,11 @@
     "address": "BBmU1XHK4KLwUuYfq8vxEg3dQ8YFXrQPk3jQrr5npump",
     "symbol": "ZELFAE",
     "name": "Zelda Fairy",
-    "liquidity_usd": 79184.88499885672,
+    "liquidity_usd": 0.0009140668807952985,
     "source_listed_at": "2026-12-19T16:56:27",
     "peak_liquidity_usd": 79184.88499885672,
-    "last_checked_at": "2026-12-19T16:56:44.287357+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-20T19:15:56.059903+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-19T20:13:04.533979+00:00",
@@ -13763,7 +13763,7 @@
     "liquidity_usd": 19506.56128475313,
     "source_listed_at": "2026-12-19T20:12:46",
     "peak_liquidity_usd": 19506.56128475313,
-    "last_checked_at": "2026-12-19T20:13:05.110687+00:00",
+    "last_checked_at": "2026-12-20T19:15:56.059903+00:00",
     "rug_flag": false
   },
   {
