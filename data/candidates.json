@@ -13765,5 +13765,49 @@
     "peak_liquidity_usd": 19506.56128475313,
     "last_checked_at": "2026-12-19T20:13:05.110687+00:00",
     "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-20T07:57:55.246438+00:00",
+    "address": "9CZKZTGmZx9FeoKHWx9y1Lo1vzLfiDYnWamQKkk2Jc52",
+    "symbol": "MICHU",
+    "name": "\u30df\u30c1\u30e5",
+    "liquidity_usd": 11597.29402542314,
+    "source_listed_at": "2026-12-20T07:57:39",
+    "peak_liquidity_usd": 11597.29402542314,
+    "last_checked_at": "",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-20T07:57:55.246461+00:00",
+    "address": "JB9hnsKrMDQgFiuaH5XMUB4NkD6SycFqmQeyCZHpump",
+    "symbol": "Newred",
+    "name": "Newcastle Red",
+    "liquidity_usd": 78812.0538736744,
+    "source_listed_at": "2026-12-20T07:57:24",
+    "peak_liquidity_usd": 78812.0538736744,
+    "last_checked_at": "2026-12-20T07:57:55.724074+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-20T07:57:55.246467+00:00",
+    "address": "AorPbonpfVNGieGh7ghTnddJ2ehXBQVNFxQPGRxW4REm",
+    "symbol": "CHARLIE",
+    "name": "Charlie The Horse",
+    "liquidity_usd": 33787.683129908415,
+    "source_listed_at": "2026-12-20T07:57:14",
+    "peak_liquidity_usd": 33787.683129908415,
+    "last_checked_at": "2026-12-20T07:57:55.724074+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-20T07:57:55.246473+00:00",
+    "address": "3nbZJXT7cdDkAPpmnW86GBh1En3UX7ykacsHHUM7yVE5",
+    "symbol": "PRECIOUS",
+    "name": "The Lord of the Chips",
+    "liquidity_usd": 26505.12585823419,
+    "source_listed_at": "2026-12-20T07:57:10",
+    "peak_liquidity_usd": 26505.12585823419,
+    "last_checked_at": "2026-12-20T07:57:55.724074+00:00",
+    "rug_flag": false
   }
 ]
