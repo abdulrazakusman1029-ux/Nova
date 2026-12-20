@@ -13650,11 +13650,11 @@
     "address": "HiGm2qzddSSgDYSoSevYfPVM9GxMviWc2L1SQdj2G7Ra",
     "symbol": "TOYS",
     "name": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
-    "liquidity_usd": 20521.585005128254,
+    "liquidity_usd": 1.1983146758886528e-07,
     "source_listed_at": "2026-12-17T07:09:30",
     "peak_liquidity_usd": 20521.585005128254,
-    "last_checked_at": "2026-12-19T16:56:44.287357+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-20T01:51:08.285090+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-17T14:16:52.049769+00:00",
@@ -13683,11 +13683,11 @@
     "address": "54wgJuJcxdD1HQhYRZaJAP7Gp8KoGyp58LVpzxN7ojeJ",
     "symbol": "NEKO",
     "name": "Nekocoin",
-    "liquidity_usd": 17586.870491163223,
+    "liquidity_usd": 0.0036117148471632643,
     "source_listed_at": "2026-12-17T19:41:24",
     "peak_liquidity_usd": 17586.870491163223,
-    "last_checked_at": "2026-12-19T11:54:16.184756+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-20T01:51:08.285090+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-18T16:45:34.302340+00:00",
@@ -13697,7 +13697,7 @@
     "liquidity_usd": 12605.947260231806,
     "source_listed_at": "2026-12-18T16:45:01",
     "peak_liquidity_usd": 12605.947260231806,
-    "last_checked_at": "2026-12-19T11:54:16.184756+00:00",
+    "last_checked_at": "2026-12-20T01:51:08.285090+00:00",
     "rug_flag": false
   },
   {
