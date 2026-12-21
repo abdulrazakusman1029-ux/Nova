@@ -13785,7 +13785,7 @@
     "liquidity_usd": 78812.0538736744,
     "source_listed_at": "2026-12-20T07:57:24",
     "peak_liquidity_usd": 78812.0538736744,
-    "last_checked_at": "2026-12-20T07:57:55.724074+00:00",
+    "last_checked_at": "2026-12-21T14:58:37.441963+00:00",
     "rug_flag": false
   },
   {
@@ -13796,7 +13796,7 @@
     "liquidity_usd": 33787.683129908415,
     "source_listed_at": "2026-12-20T07:57:14",
     "peak_liquidity_usd": 33787.683129908415,
-    "last_checked_at": "2026-12-20T07:57:55.724074+00:00",
+    "last_checked_at": "2026-12-21T14:58:37.441963+00:00",
     "rug_flag": false
   },
   {
@@ -13852,6 +13852,17 @@
     "source_listed_at": "2026-12-21T05:22:18",
     "peak_liquidity_usd": 73010.47832011188,
     "last_checked_at": "2026-12-21T05:23:19.585310+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-21T14:58:37.151262+00:00",
+    "address": "BeePxRQFTHaCFQw9C77eG13eLuoSq3PobcMTgHjfonnK",
+    "symbol": "COMPUTE",
+    "name": "Compute Coin",
+    "liquidity_usd": 11669.725065063705,
+    "source_listed_at": "2026-12-21T14:58:28",
+    "peak_liquidity_usd": 11669.725065063705,
+    "last_checked_at": "2026-12-21T14:58:37.441963+00:00",
     "rug_flag": false
   }
 ]
