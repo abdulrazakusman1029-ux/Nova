@@ -13774,7 +13774,7 @@
     "liquidity_usd": 11597.29402542314,
     "source_listed_at": "2026-12-20T07:57:39",
     "peak_liquidity_usd": 11597.29402542314,
-    "last_checked_at": "2026-12-20T14:25:03.039289+00:00",
+    "last_checked_at": "2026-12-21T22:33:07.327689+00:00",
     "rug_flag": false
   },
   {
@@ -13804,11 +13804,11 @@
     "address": "3nbZJXT7cdDkAPpmnW86GBh1En3UX7ykacsHHUM7yVE5",
     "symbol": "PRECIOUS",
     "name": "The Lord of the Chips",
-    "liquidity_usd": 26505.12585823419,
+    "liquidity_usd": 4.5469412949217755e-07,
     "source_listed_at": "2026-12-20T07:57:10",
     "peak_liquidity_usd": 26505.12585823419,
-    "last_checked_at": "2026-12-20T07:57:55.724074+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-21T22:33:07.327689+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-20T14:25:02.583746+00:00",
@@ -13818,7 +13818,7 @@
     "liquidity_usd": 26001.714366642453,
     "source_listed_at": "2026-12-20T14:24:42",
     "peak_liquidity_usd": 26001.714366642453,
-    "last_checked_at": "2026-12-20T14:25:03.039289+00:00",
+    "last_checked_at": "2026-12-21T22:33:07.327689+00:00",
     "rug_flag": false
   },
   {
