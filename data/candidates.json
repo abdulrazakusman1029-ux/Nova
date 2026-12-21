@@ -13697,7 +13697,7 @@
     "liquidity_usd": 12605.947260231806,
     "source_listed_at": "2026-12-18T16:45:01",
     "peak_liquidity_usd": 12605.947260231806,
-    "last_checked_at": "2026-12-20T01:51:08.285090+00:00",
+    "last_checked_at": "2026-12-21T05:23:19.585310+00:00",
     "rug_flag": false
   },
   {
@@ -13741,7 +13741,7 @@
     "liquidity_usd": 34241.649564369196,
     "source_listed_at": "2026-12-19T06:06:48",
     "peak_liquidity_usd": 34241.649564369196,
-    "last_checked_at": "2026-12-19T23:00:07.060553+00:00",
+    "last_checked_at": "2026-12-21T05:23:19.585310+00:00",
     "rug_flag": false
   },
   {
@@ -13841,6 +13841,17 @@
     "source_listed_at": "2026-12-20T23:26:28",
     "peak_liquidity_usd": 10660.482638559306,
     "last_checked_at": "2026-12-20T23:26:55.170323+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-21T05:23:19.109203+00:00",
+    "address": "2cjanhkJs54fAAgEf9xEJKzGFWNJvvw4G7vcDU74bonk",
+    "symbol": "SATGHOST",
+    "name": "Satoshi Ghost",
+    "liquidity_usd": 73010.47832011188,
+    "source_listed_at": "2026-12-21T05:22:18",
+    "peak_liquidity_usd": 73010.47832011188,
+    "last_checked_at": "2026-12-21T05:23:19.585310+00:00",
     "rug_flag": false
   }
 ]
