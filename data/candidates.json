@@ -13752,7 +13752,7 @@
     "liquidity_usd": 0.0009140668807952985,
     "source_listed_at": "2026-12-19T16:56:27",
     "peak_liquidity_usd": 79184.88499885672,
-    "last_checked_at": "2026-12-20T19:15:56.059903+00:00",
+    "last_checked_at": "2026-12-22T11:26:19.660854+00:00",
     "rug_flag": true
   },
   {
@@ -13763,7 +13763,7 @@
     "liquidity_usd": 19506.56128475313,
     "source_listed_at": "2026-12-19T20:12:46",
     "peak_liquidity_usd": 19506.56128475313,
-    "last_checked_at": "2026-12-20T19:15:56.059903+00:00",
+    "last_checked_at": "2026-12-22T11:26:19.660854+00:00",
     "rug_flag": false
   },
   {
@@ -13896,6 +13896,17 @@
     "source_listed_at": "2026-12-22T03:51:31",
     "peak_liquidity_usd": 11008.609166005688,
     "last_checked_at": "2026-12-22T03:52:02.946987+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-22T11:26:19.311784+00:00",
+    "address": "E7Z99gVUEH5jwAhoA6LDFBJvh3k8TL3TbRmscfNF3SVP",
+    "symbol": "NOF",
+    "name": "National Oil Fund",
+    "liquidity_usd": 86505.0673768534,
+    "source_listed_at": "2026-12-22T11:26:04",
+    "peak_liquidity_usd": 86505.0673768534,
+    "last_checked_at": "2026-12-22T11:26:19.660854+00:00",
     "rug_flag": false
   }
 ]
