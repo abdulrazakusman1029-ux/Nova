@@ -13829,7 +13829,7 @@
     "liquidity_usd": 12046.396470262367,
     "source_listed_at": "2026-12-20T23:26:47",
     "peak_liquidity_usd": 12046.396470262367,
-    "last_checked_at": "2026-12-20T23:26:55.170323+00:00",
+    "last_checked_at": "2026-12-22T19:13:39.833112+00:00",
     "rug_flag": false
   },
   {
@@ -13840,7 +13840,7 @@
     "liquidity_usd": 10660.482638559306,
     "source_listed_at": "2026-12-20T23:26:28",
     "peak_liquidity_usd": 10660.482638559306,
-    "last_checked_at": "2026-12-20T23:26:55.170323+00:00",
+    "last_checked_at": "2026-12-22T19:13:39.833112+00:00",
     "rug_flag": false
   },
   {
@@ -13907,6 +13907,17 @@
     "source_listed_at": "2026-12-22T11:26:04",
     "peak_liquidity_usd": 86505.0673768534,
     "last_checked_at": "2026-12-22T11:26:19.660854+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-22T19:13:39.465447+00:00",
+    "address": "34E5E2fGczcbMjZXFjZ7YaoCeh62EnGz6iP6LzAdpump",
+    "symbol": "MONA",
+    "name": "MONA",
+    "liquidity_usd": 20380.15125381225,
+    "source_listed_at": "2026-12-22T19:13:20",
+    "peak_liquidity_usd": 20380.15125381225,
+    "last_checked_at": "2026-12-22T19:13:39.833112+00:00",
     "rug_flag": false
   }
 ]
