@@ -13864,5 +13864,38 @@
     "peak_liquidity_usd": 11669.725065063705,
     "last_checked_at": "2026-12-21T14:58:37.441963+00:00",
     "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-22T03:52:02.509365+00:00",
+    "address": "EKsE8DDJNrRTCC2rExuUpQzUCn3PmcPGLfCYzXJayYqf",
+    "symbol": "InferX",
+    "name": "InferX",
+    "liquidity_usd": 10680.590637771555,
+    "source_listed_at": "2026-12-22T03:52:01",
+    "peak_liquidity_usd": 10680.590637771555,
+    "last_checked_at": "2026-12-22T03:52:02.946987+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-22T03:52:02.509384+00:00",
+    "address": "5ELZShQ66N1NQPnUxvZQVZmkSu52eriY5XhPWci1z1v4",
+    "symbol": "HASH",
+    "name": "Hashstone",
+    "liquidity_usd": 33055.41649698802,
+    "source_listed_at": "2026-12-22T03:51:37",
+    "peak_liquidity_usd": 33055.41649698802,
+    "last_checked_at": "2026-12-22T03:52:02.946987+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-22T03:52:02.509395+00:00",
+    "address": "A2T7KDPvbKvknswXi7D66cZmZg6nc5ZNwp1MJD3mJAEK",
+    "symbol": "INFERX",
+    "name": "InferX",
+    "liquidity_usd": 11008.609166005688,
+    "source_listed_at": "2026-12-22T03:51:31",
+    "peak_liquidity_usd": 11008.609166005688,
+    "last_checked_at": "2026-12-22T03:52:02.946987+00:00",
+    "rug_flag": false
   }
 ]
