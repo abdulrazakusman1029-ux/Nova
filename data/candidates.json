@@ -13873,7 +13873,7 @@
     "liquidity_usd": 10680.590637771555,
     "source_listed_at": "2026-12-22T03:52:01",
     "peak_liquidity_usd": 10680.590637771555,
-    "last_checked_at": "2026-12-22T03:52:02.946987+00:00",
+    "last_checked_at": "2026-12-23T20:36:37.609156+00:00",
     "rug_flag": false
   },
   {
@@ -13884,7 +13884,7 @@
     "liquidity_usd": 33055.41649698802,
     "source_listed_at": "2026-12-22T03:51:37",
     "peak_liquidity_usd": 33055.41649698802,
-    "last_checked_at": "2026-12-22T03:52:02.946987+00:00",
+    "last_checked_at": "2026-12-23T20:36:37.609156+00:00",
     "rug_flag": false
   },
   {
@@ -13973,6 +13973,17 @@
     "source_listed_at": "2026-12-23T14:49:59",
     "peak_liquidity_usd": 19760.802917445322,
     "last_checked_at": "2026-12-23T14:50:19.901574+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-23T20:36:36.998203+00:00",
+    "address": "C4xHc8v3bBXqrUGmccfkbhJKtnFc6ocdf845d6mBpump",
+    "symbol": "GOF",
+    "name": "Global Oil Fund",
+    "liquidity_usd": 6358.430886586832,
+    "source_listed_at": "2026-12-23T20:36:15",
+    "peak_liquidity_usd": 6358.430886586832,
+    "last_checked_at": "2026-12-23T20:36:37.609156+00:00",
     "rug_flag": false
   }
 ]
