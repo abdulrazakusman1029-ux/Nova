@@ -13796,7 +13796,7 @@
     "liquidity_usd": 33787.683129908415,
     "source_listed_at": "2026-12-20T07:57:14",
     "peak_liquidity_usd": 33787.683129908415,
-    "last_checked_at": "2026-12-21T14:58:37.441963+00:00",
+    "last_checked_at": "2026-12-23T07:10:05.300903+00:00",
     "rug_flag": false
   },
   {
@@ -13862,7 +13862,7 @@
     "liquidity_usd": 11669.725065063705,
     "source_listed_at": "2026-12-21T14:58:28",
     "peak_liquidity_usd": 11669.725065063705,
-    "last_checked_at": "2026-12-21T14:58:37.441963+00:00",
+    "last_checked_at": "2026-12-23T07:10:05.300903+00:00",
     "rug_flag": false
   },
   {
@@ -13929,6 +13929,17 @@
     "source_listed_at": "2026-12-23T00:24:57",
     "peak_liquidity_usd": 53886.55280578878,
     "last_checked_at": "2026-12-23T00:25:13.250702+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-23T07:10:03.501979+00:00",
+    "address": "D7ApvFqj8v6VBLjURNbYPYuuzPiEQbjpXrSSg4rApump",
+    "symbol": "NVGRADE",
+    "name": "Nvidia Reportcard",
+    "liquidity_usd": 57545.04252881298,
+    "source_listed_at": "2026-12-23T07:09:36",
+    "peak_liquidity_usd": 57545.04252881298,
+    "last_checked_at": "2026-12-23T07:10:05.300903+00:00",
     "rug_flag": false
   }
 ]
