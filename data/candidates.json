@@ -13785,7 +13785,7 @@
     "liquidity_usd": 78812.0538736744,
     "source_listed_at": "2026-12-20T07:57:24",
     "peak_liquidity_usd": 78812.0538736744,
-    "last_checked_at": "2026-12-21T14:58:37.441963+00:00",
+    "last_checked_at": "2026-12-23T00:25:13.250702+00:00",
     "rug_flag": false
   },
   {
@@ -13851,7 +13851,7 @@
     "liquidity_usd": 73010.47832011188,
     "source_listed_at": "2026-12-21T05:22:18",
     "peak_liquidity_usd": 73010.47832011188,
-    "last_checked_at": "2026-12-21T05:23:19.585310+00:00",
+    "last_checked_at": "2026-12-23T00:25:13.250702+00:00",
     "rug_flag": false
   },
   {
@@ -13918,6 +13918,17 @@
     "source_listed_at": "2026-12-22T19:13:20",
     "peak_liquidity_usd": 20380.15125381225,
     "last_checked_at": "2026-12-22T19:13:39.833112+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-23T00:25:12.804757+00:00",
+    "address": "63MJHekzVsjcaoCd6z5EzuasTuLBtEZeVy2nXTGHpump",
+    "symbol": "Doomtix",
+    "name": "Doomsday King",
+    "liquidity_usd": 53886.55280578878,
+    "source_listed_at": "2026-12-23T00:24:57",
+    "peak_liquidity_usd": 53886.55280578878,
+    "last_checked_at": "2026-12-23T00:25:13.250702+00:00",
     "rug_flag": false
   }
 ]
