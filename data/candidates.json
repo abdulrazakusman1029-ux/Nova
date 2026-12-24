@@ -13947,11 +13947,11 @@
     "address": "AqFShtLAPra5uYpJVKg5PStGUwMe3Em7KuvhkBvuS3A",
     "symbol": "ZPAD",
     "name": "zpad",
-    "liquidity_usd": 11347.206747834649,
+    "liquidity_usd": 1.207057244948119e-07,
     "source_listed_at": "2026-12-23T14:50:08",
     "peak_liquidity_usd": 11347.206747834649,
-    "last_checked_at": "2026-12-23T14:50:19.901574+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-24T21:57:07.384003+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-23T14:50:19.498633+00:00",
@@ -13961,7 +13961,7 @@
     "liquidity_usd": 11953.958710584924,
     "source_listed_at": "2026-12-23T14:50:06",
     "peak_liquidity_usd": 11953.958710584924,
-    "last_checked_at": "2026-12-23T14:50:19.901574+00:00",
+    "last_checked_at": "2026-12-24T21:57:07.384003+00:00",
     "rug_flag": false
   },
   {
@@ -13972,7 +13972,7 @@
     "liquidity_usd": 19760.802917445322,
     "source_listed_at": "2026-12-23T14:49:59",
     "peak_liquidity_usd": 19760.802917445322,
-    "last_checked_at": "2026-12-23T14:50:19.901574+00:00",
+    "last_checked_at": "2026-12-24T21:57:07.384003+00:00",
     "rug_flag": false
   },
   {
