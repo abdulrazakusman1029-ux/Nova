@@ -13895,7 +13895,7 @@
     "liquidity_usd": 11008.609166005688,
     "source_listed_at": "2026-12-22T03:51:31",
     "peak_liquidity_usd": 11008.609166005688,
-    "last_checked_at": "2026-12-22T03:52:02.946987+00:00",
+    "last_checked_at": "2026-12-24T01:22:59.391480+00:00",
     "rug_flag": false
   },
   {
@@ -13984,6 +13984,28 @@
     "source_listed_at": "2026-12-23T20:36:15",
     "peak_liquidity_usd": 6358.430886586832,
     "last_checked_at": "2026-12-23T20:36:37.609156+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-24T01:22:58.944896+00:00",
+    "address": "GYABuxYjz1fdC8xDjxpEkX1Xr8PpyRcHVVDTJneZBAGS",
+    "symbol": "Jioph",
+    "name": "JIO ELEPHANT",
+    "liquidity_usd": 52417.90388617604,
+    "source_listed_at": "2026-12-24T01:22:54",
+    "peak_liquidity_usd": 52417.90388617604,
+    "last_checked_at": "2026-12-24T01:22:59.391480+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-24T01:22:58.944915+00:00",
+    "address": "2jbRQj2Q7rcVeMaZ3DoVHmpfiWkKDFqJnBnWqFu8rRLN",
+    "symbol": "MAMESHIBA",
+    "name": "\u30de\u30e1\u30b7\u30d0",
+    "liquidity_usd": 11712.644419105705,
+    "source_listed_at": "2026-12-24T01:22:49",
+    "peak_liquidity_usd": 11712.644419105705,
+    "last_checked_at": "2026-12-24T01:22:59.391480+00:00",
     "rug_flag": false
   }
 ]
