@@ -13917,7 +13917,7 @@
     "liquidity_usd": 20380.15125381225,
     "source_listed_at": "2026-12-22T19:13:20",
     "peak_liquidity_usd": 20380.15125381225,
-    "last_checked_at": "2026-12-24T08:44:29.072424+00:00",
+    "last_checked_at": "2026-12-25T17:40:20.475041+00:00",
     "rug_flag": false
   },
   {
@@ -14016,7 +14016,7 @@
     "liquidity_usd": 19376.269778618756,
     "source_listed_at": "2026-12-24T08:44:06",
     "peak_liquidity_usd": 19376.269778618756,
-    "last_checked_at": "2026-12-24T08:44:29.072424+00:00",
+    "last_checked_at": "2026-12-25T17:40:20.475041+00:00",
     "rug_flag": false
   },
   {
@@ -14039,6 +14039,17 @@
     "source_listed_at": "2026-12-25T10:18:28",
     "peak_liquidity_usd": 12047.687778774587,
     "last_checked_at": "2026-12-25T10:18:39.826218+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-25T17:40:20.049273+00:00",
+    "address": "BNKwFjPMmVUTHi4LKkKEERA4q9yB5hGQqANGdWz3qX9r",
+    "symbol": "OFFICIAL\u2122",
+    "name": "OfficialCoin\u2122",
+    "liquidity_usd": 29398.511203228074,
+    "source_listed_at": "2026-12-25T17:40:03",
+    "peak_liquidity_usd": 29398.511203228074,
+    "last_checked_at": "2026-12-25T17:40:20.475041+00:00",
     "rug_flag": false
   }
 ]
