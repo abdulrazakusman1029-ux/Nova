@@ -13928,7 +13928,7 @@
     "liquidity_usd": 53886.55280578878,
     "source_listed_at": "2026-12-23T00:24:57",
     "peak_liquidity_usd": 53886.55280578878,
-    "last_checked_at": "2026-12-24T16:24:56.564952+00:00",
+    "last_checked_at": "2026-12-25T22:46:40.074090+00:00",
     "rug_flag": false
   },
   {
@@ -13939,7 +13939,7 @@
     "liquidity_usd": 57545.04252881298,
     "source_listed_at": "2026-12-23T07:09:36",
     "peak_liquidity_usd": 57545.04252881298,
-    "last_checked_at": "2026-12-24T16:24:56.564952+00:00",
+    "last_checked_at": "2026-12-25T22:46:40.074090+00:00",
     "rug_flag": false
   },
   {
@@ -14050,6 +14050,17 @@
     "source_listed_at": "2026-12-25T17:40:03",
     "peak_liquidity_usd": 29398.511203228074,
     "last_checked_at": "2026-12-25T17:40:20.475041+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-25T22:46:39.554025+00:00",
+    "address": "G1sZfL8kKcBy4irkLbYvRQqgLpEAqbGFd1PBCDBt46Ez",
+    "symbol": "FLOOD",
+    "name": "FLOOD",
+    "liquidity_usd": 16985.157165777982,
+    "source_listed_at": "2026-12-25T22:46:33",
+    "peak_liquidity_usd": 16985.157165777982,
+    "last_checked_at": "2026-12-25T22:46:40.074090+00:00",
     "rug_flag": false
   }
 ]
