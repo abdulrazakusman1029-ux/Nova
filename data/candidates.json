@@ -13870,11 +13870,11 @@
     "address": "EKsE8DDJNrRTCC2rExuUpQzUCn3PmcPGLfCYzXJayYqf",
     "symbol": "InferX",
     "name": "InferX",
-    "liquidity_usd": 10680.590637771555,
+    "liquidity_usd": 3.31738534681003e-07,
     "source_listed_at": "2026-12-22T03:52:01",
     "peak_liquidity_usd": 10680.590637771555,
-    "last_checked_at": "2026-12-23T20:36:37.609156+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-25T02:28:39.421875+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-22T03:52:02.509384+00:00",
@@ -13884,7 +13884,7 @@
     "liquidity_usd": 33055.41649698802,
     "source_listed_at": "2026-12-22T03:51:37",
     "peak_liquidity_usd": 33055.41649698802,
-    "last_checked_at": "2026-12-23T20:36:37.609156+00:00",
+    "last_checked_at": "2026-12-25T02:28:39.421875+00:00",
     "rug_flag": false
   },
   {
@@ -13983,7 +13983,7 @@
     "liquidity_usd": 6358.430886586832,
     "source_listed_at": "2026-12-23T20:36:15",
     "peak_liquidity_usd": 6358.430886586832,
-    "last_checked_at": "2026-12-23T20:36:37.609156+00:00",
+    "last_checked_at": "2026-12-25T02:28:39.421875+00:00",
     "rug_flag": false
   },
   {
