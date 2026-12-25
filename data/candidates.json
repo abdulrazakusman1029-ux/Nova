@@ -13994,7 +13994,7 @@
     "liquidity_usd": 52417.90388617604,
     "source_listed_at": "2026-12-24T01:22:54",
     "peak_liquidity_usd": 52417.90388617604,
-    "last_checked_at": "2026-12-24T01:22:59.391480+00:00",
+    "last_checked_at": "2026-12-25T10:18:39.826218+00:00",
     "rug_flag": false
   },
   {
@@ -14005,7 +14005,7 @@
     "liquidity_usd": 11712.644419105705,
     "source_listed_at": "2026-12-24T01:22:49",
     "peak_liquidity_usd": 11712.644419105705,
-    "last_checked_at": "2026-12-24T01:22:59.391480+00:00",
+    "last_checked_at": "2026-12-25T10:18:39.826218+00:00",
     "rug_flag": false
   },
   {
@@ -14028,6 +14028,17 @@
     "source_listed_at": "2026-12-24T16:24:42",
     "peak_liquidity_usd": 57102.06034524792,
     "last_checked_at": "2026-12-24T16:24:56.564952+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-25T10:18:39.325984+00:00",
+    "address": "BKJe3ozisuVpV7N3Xz7UkfsptB6VN9TzBMbq6prmJacU",
+    "symbol": "HELP",
+    "name": "Help Everyone",
+    "liquidity_usd": 12047.687778774587,
+    "source_listed_at": "2026-12-25T10:18:28",
+    "peak_liquidity_usd": 12047.687778774587,
+    "last_checked_at": "2026-12-25T10:18:39.826218+00:00",
     "rug_flag": false
   }
 ]
