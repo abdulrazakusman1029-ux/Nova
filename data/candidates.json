@@ -13972,7 +13972,7 @@
     "liquidity_usd": 19760.802917445322,
     "source_listed_at": "2026-12-23T14:49:59",
     "peak_liquidity_usd": 19760.802917445322,
-    "last_checked_at": "2026-12-24T21:57:07.384003+00:00",
+    "last_checked_at": "2026-12-26T09:46:15.084010+00:00",
     "rug_flag": false
   },
   {
@@ -13983,7 +13983,7 @@
     "liquidity_usd": 6358.430886586832,
     "source_listed_at": "2026-12-23T20:36:15",
     "peak_liquidity_usd": 6358.430886586832,
-    "last_checked_at": "2026-12-25T02:28:39.421875+00:00",
+    "last_checked_at": "2026-12-26T09:46:15.084010+00:00",
     "rug_flag": false
   },
   {
@@ -14061,6 +14061,17 @@
     "source_listed_at": "2026-12-25T22:46:33",
     "peak_liquidity_usd": 16985.157165777982,
     "last_checked_at": "2026-12-25T22:46:40.074090+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-26T09:46:14.618283+00:00",
+    "address": "BpF8RrHATu8k1w3WEiEUw5VH9qnbVHcxBD1xg4Jg9qbv",
+    "symbol": "JELLYT",
+    "name": "JellyTerminal",
+    "liquidity_usd": 23996.88421590739,
+    "source_listed_at": "2026-12-26T09:46:02",
+    "peak_liquidity_usd": 23996.88421590739,
+    "last_checked_at": "2026-12-26T09:46:15.084010+00:00",
     "rug_flag": false
   }
 ]
