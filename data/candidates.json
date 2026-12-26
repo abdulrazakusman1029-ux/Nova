@@ -13994,7 +13994,7 @@
     "liquidity_usd": 52417.90388617604,
     "source_listed_at": "2026-12-24T01:22:54",
     "peak_liquidity_usd": 52417.90388617604,
-    "last_checked_at": "2026-12-25T10:18:39.826218+00:00",
+    "last_checked_at": "2026-12-26T16:16:55.239975+00:00",
     "rug_flag": false
   },
   {
@@ -14005,7 +14005,7 @@
     "liquidity_usd": 11712.644419105705,
     "source_listed_at": "2026-12-24T01:22:49",
     "peak_liquidity_usd": 11712.644419105705,
-    "last_checked_at": "2026-12-25T10:18:39.826218+00:00",
+    "last_checked_at": "2026-12-26T16:16:55.239975+00:00",
     "rug_flag": false
   },
   {
@@ -14072,6 +14072,17 @@
     "source_listed_at": "2026-12-26T09:46:02",
     "peak_liquidity_usd": 23996.88421590739,
     "last_checked_at": "2026-12-26T09:46:15.084010+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-26T16:16:54.666029+00:00",
+    "address": "D8t2JEbhSieBivYYsk1XeWC4thsx4bR42mQE3G12YkQc",
+    "symbol": "ZDEX",
+    "name": "Zdex",
+    "liquidity_usd": 11149.633299407937,
+    "source_listed_at": "2026-12-26T16:16:35",
+    "peak_liquidity_usd": 11149.633299407937,
+    "last_checked_at": "2026-12-26T16:16:55.239975+00:00",
     "rug_flag": false
   }
 ]
