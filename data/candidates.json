@@ -13950,7 +13950,7 @@
     "liquidity_usd": 1.207057244948119e-07,
     "source_listed_at": "2026-12-23T14:50:08",
     "peak_liquidity_usd": 11347.206747834649,
-    "last_checked_at": "2026-12-24T21:57:07.384003+00:00",
+    "last_checked_at": "2026-12-26T02:55:40.404124+00:00",
     "rug_flag": true
   },
   {
@@ -13961,7 +13961,7 @@
     "liquidity_usd": 11953.958710584924,
     "source_listed_at": "2026-12-23T14:50:06",
     "peak_liquidity_usd": 11953.958710584924,
-    "last_checked_at": "2026-12-24T21:57:07.384003+00:00",
+    "last_checked_at": "2026-12-26T02:55:40.404124+00:00",
     "rug_flag": false
   },
   {
@@ -14024,11 +14024,11 @@
     "address": "HwmDNzJJfRwXQT8gFMS6DD92Q5W8Uu5GUg1k3J5Dmoon",
     "symbol": "Ronlio",
     "name": "Ronaldo Goal Lion\u26a1",
-    "liquidity_usd": 57102.06034524792,
+    "liquidity_usd": 9.936288012879557e-06,
     "source_listed_at": "2026-12-24T16:24:42",
     "peak_liquidity_usd": 57102.06034524792,
-    "last_checked_at": "2026-12-24T16:24:56.564952+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-26T02:55:40.404124+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-25T10:18:39.325984+00:00",
