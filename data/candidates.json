@@ -14027,7 +14027,7 @@
     "liquidity_usd": 9.936288012879557e-06,
     "source_listed_at": "2026-12-24T16:24:42",
     "peak_liquidity_usd": 57102.06034524792,
-    "last_checked_at": "2026-12-26T02:55:40.404124+00:00",
+    "last_checked_at": "2026-12-27T07:05:38.057640+00:00",
     "rug_flag": true
   },
   {
@@ -14060,7 +14060,7 @@
     "liquidity_usd": 16985.157165777982,
     "source_listed_at": "2026-12-25T22:46:33",
     "peak_liquidity_usd": 16985.157165777982,
-    "last_checked_at": "2026-12-25T22:46:40.074090+00:00",
+    "last_checked_at": "2026-12-27T07:05:38.057640+00:00",
     "rug_flag": false
   },
   {
@@ -14116,6 +14116,17 @@
     "source_listed_at": "2026-12-27T00:38:00",
     "peak_liquidity_usd": 11408.19280971985,
     "last_checked_at": "2026-12-27T00:38:18.170522+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-27T07:05:37.684311+00:00",
+    "address": "D1vnGZroTJYh4qtTZhYhkdkqadWJ5VaPwSK9aa2jcUaw",
+    "symbol": "PeaceCat",
+    "name": "PeaceCat",
+    "liquidity_usd": 16487.367444870582,
+    "source_listed_at": "2026-12-27T07:05:04",
+    "peak_liquidity_usd": 16487.367444870582,
+    "last_checked_at": "2026-12-27T07:05:38.057640+00:00",
     "rug_flag": false
   }
 ]
