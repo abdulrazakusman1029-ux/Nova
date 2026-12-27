@@ -14084,5 +14084,38 @@
     "peak_liquidity_usd": 11149.633299407937,
     "last_checked_at": "2026-12-26T16:16:55.239975+00:00",
     "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-27T00:38:17.846809+00:00",
+    "address": "9m5SjfsLpX1A7kvSGjUq5MzfvKgwruALVzQPbrTnZWBo",
+    "symbol": "2099",
+    "name": "Solana 2099",
+    "liquidity_usd": 11408.707163402752,
+    "source_listed_at": "2026-12-27T00:38:15",
+    "peak_liquidity_usd": 11408.707163402752,
+    "last_checked_at": "2026-12-27T00:38:18.170522+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-27T00:38:17.846837+00:00",
+    "address": "8Yps3UbzgLUxaGQMibbxgcJSPZx2pumz7tzFcFobdYaK",
+    "symbol": "Cryptokoin",
+    "name": "Cryptokoinomonas",
+    "liquidity_usd": 24140.665860654914,
+    "source_listed_at": "2026-12-27T00:38:02",
+    "peak_liquidity_usd": 24140.665860654914,
+    "last_checked_at": "2026-12-27T00:38:18.170522+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-27T00:38:17.846846+00:00",
+    "address": "41ZUc9GjETGCEaJ8pPiXrWkRPNRFDoasDZRcDGLQ4yQF",
+    "symbol": "INFR",
+    "name": "Inferon AI",
+    "liquidity_usd": 11408.19280971985,
+    "source_listed_at": "2026-12-27T00:38:00",
+    "peak_liquidity_usd": 11408.19280971985,
+    "last_checked_at": "2026-12-27T00:38:18.170522+00:00",
+    "rug_flag": false
   }
 ]
