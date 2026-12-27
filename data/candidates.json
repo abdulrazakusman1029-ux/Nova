@@ -14060,7 +14060,7 @@
     "liquidity_usd": 16985.157165777982,
     "source_listed_at": "2026-12-25T22:46:33",
     "peak_liquidity_usd": 16985.157165777982,
-    "last_checked_at": "2026-12-27T07:05:38.057640+00:00",
+    "last_checked_at": "2026-12-27T23:44:54.183094+00:00",
     "rug_flag": false
   },
   {
@@ -14101,11 +14101,11 @@
     "address": "8Yps3UbzgLUxaGQMibbxgcJSPZx2pumz7tzFcFobdYaK",
     "symbol": "Cryptokoin",
     "name": "Cryptokoinomonas",
-    "liquidity_usd": 24140.665860654914,
+    "liquidity_usd": 0.0021808793832866083,
     "source_listed_at": "2026-12-27T00:38:02",
     "peak_liquidity_usd": 24140.665860654914,
-    "last_checked_at": "2026-12-27T00:38:18.170522+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-27T23:44:54.183094+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-27T00:38:17.846846+00:00",
@@ -14115,7 +14115,7 @@
     "liquidity_usd": 11408.19280971985,
     "source_listed_at": "2026-12-27T00:38:00",
     "peak_liquidity_usd": 11408.19280971985,
-    "last_checked_at": "2026-12-27T00:38:18.170522+00:00",
+    "last_checked_at": "2026-12-27T23:44:54.183094+00:00",
     "rug_flag": false
   },
   {
