@@ -14049,7 +14049,7 @@
     "liquidity_usd": 29398.511203228074,
     "source_listed_at": "2026-12-25T17:40:03",
     "peak_liquidity_usd": 29398.511203228074,
-    "last_checked_at": "2026-12-26T20:48:45.480933+00:00",
+    "last_checked_at": "2026-12-27T19:40:05.728894+00:00",
     "rug_flag": false
   },
   {
@@ -14093,7 +14093,7 @@
     "liquidity_usd": 11408.707163402752,
     "source_listed_at": "2026-12-27T00:38:15",
     "peak_liquidity_usd": 11408.707163402752,
-    "last_checked_at": "2026-12-27T00:38:18.170522+00:00",
+    "last_checked_at": "2026-12-27T19:40:05.728894+00:00",
     "rug_flag": false
   },
   {
@@ -14127,6 +14127,17 @@
     "source_listed_at": "2026-12-27T07:05:04",
     "peak_liquidity_usd": 16487.367444870582,
     "last_checked_at": "2026-12-27T07:05:38.057640+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-27T19:40:05.105836+00:00",
+    "address": "FgUcd2xyvaz56d9G1rbgHFhnoRj4MqnJ4uqt97CfXM6F",
+    "symbol": "\u7f8a\u7f8a\u5f97\u4ebf",
+    "name": "\u7f8a\u7f8a\u5f97\u4ebf",
+    "liquidity_usd": 11870.20039926457,
+    "source_listed_at": "2026-12-27T19:39:44",
+    "peak_liquidity_usd": 11870.20039926457,
+    "last_checked_at": "2026-12-27T19:40:05.728894+00:00",
     "rug_flag": false
   }
 ]
