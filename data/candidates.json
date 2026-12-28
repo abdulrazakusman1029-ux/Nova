@@ -14049,7 +14049,7 @@
     "liquidity_usd": 29398.511203228074,
     "source_listed_at": "2026-12-25T17:40:03",
     "peak_liquidity_usd": 29398.511203228074,
-    "last_checked_at": "2026-12-27T19:40:05.728894+00:00",
+    "last_checked_at": "2026-12-28T16:23:38.932406+00:00",
     "rug_flag": false
   },
   {
@@ -14082,7 +14082,7 @@
     "liquidity_usd": 11149.633299407937,
     "source_listed_at": "2026-12-26T16:16:35",
     "peak_liquidity_usd": 11149.633299407937,
-    "last_checked_at": "2026-12-27T14:27:44.490050+00:00",
+    "last_checked_at": "2026-12-28T16:23:38.932406+00:00",
     "rug_flag": false
   },
   {
@@ -14138,6 +14138,17 @@
     "source_listed_at": "2026-12-27T19:39:44",
     "peak_liquidity_usd": 11870.20039926457,
     "last_checked_at": "2026-12-27T19:40:05.728894+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-28T16:23:38.609524+00:00",
+    "address": "31TVQjEggwb9CVj9BnkCeN7yjpiG1xhL59Lds1aDbtuv",
+    "symbol": "UGR",
+    "name": "UNITED GOLD RESERVE",
+    "liquidity_usd": 10992.70010651547,
+    "source_listed_at": "2026-12-28T16:23:22",
+    "peak_liquidity_usd": 10992.70010651547,
+    "last_checked_at": "2026-12-28T16:23:38.932406+00:00",
     "rug_flag": false
   }
 ]
