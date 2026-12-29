@@ -14090,11 +14090,11 @@
     "address": "9m5SjfsLpX1A7kvSGjUq5MzfvKgwruALVzQPbrTnZWBo",
     "symbol": "2099",
     "name": "Solana 2099",
-    "liquidity_usd": 11408.707163402752,
+    "liquidity_usd": 3.7196159255441246e-05,
     "source_listed_at": "2026-12-27T00:38:15",
     "peak_liquidity_usd": 11408.707163402752,
-    "last_checked_at": "2026-12-27T19:40:05.728894+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-29T01:02:23.170009+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-27T00:38:17.846837+00:00",
@@ -14104,7 +14104,7 @@
     "liquidity_usd": 0.0021808793832866083,
     "source_listed_at": "2026-12-27T00:38:02",
     "peak_liquidity_usd": 24140.665860654914,
-    "last_checked_at": "2026-12-27T23:44:54.183094+00:00",
+    "last_checked_at": "2026-12-29T01:02:23.170009+00:00",
     "rug_flag": true
   },
   {
@@ -14137,7 +14137,7 @@
     "liquidity_usd": 11870.20039926457,
     "source_listed_at": "2026-12-27T19:39:44",
     "peak_liquidity_usd": 11870.20039926457,
-    "last_checked_at": "2026-12-27T19:40:05.728894+00:00",
+    "last_checked_at": "2026-12-29T01:02:23.170009+00:00",
     "rug_flag": false
   },
   {
