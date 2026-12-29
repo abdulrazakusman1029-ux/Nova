@@ -14115,7 +14115,7 @@
     "liquidity_usd": 11408.19280971985,
     "source_listed_at": "2026-12-27T00:38:00",
     "peak_liquidity_usd": 11408.19280971985,
-    "last_checked_at": "2026-12-27T23:44:54.183094+00:00",
+    "last_checked_at": "2026-12-29T08:14:44.993943+00:00",
     "rug_flag": false
   },
   {
@@ -14149,6 +14149,28 @@
     "source_listed_at": "2026-12-28T16:23:22",
     "peak_liquidity_usd": 10992.70010651547,
     "last_checked_at": "2026-12-28T16:23:38.932406+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-29T08:14:44.435660+00:00",
+    "address": "G45Z42zVzv9v37g22vh1yRHiSnimJeBQV168i8hZpump",
+    "symbol": "DOOTIX",
+    "name": "DOOMSDAY TICKET TITAN",
+    "liquidity_usd": 42385.15097035221,
+    "source_listed_at": "2026-12-29T08:14:41",
+    "peak_liquidity_usd": 42385.15097035221,
+    "last_checked_at": "2026-12-29T08:14:44.993943+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-29T08:14:44.435686+00:00",
+    "address": "99GXisBNt5KqeaaJTtw99F2JupuKJ4oAUBYhfKkPBAGS",
+    "symbol": "Hypatl",
+    "name": "Hype Atlas",
+    "liquidity_usd": 25898.23590251021,
+    "source_listed_at": "2026-12-29T08:14:11",
+    "peak_liquidity_usd": 25898.23590251021,
+    "last_checked_at": "2026-12-29T08:14:44.993943+00:00",
     "rug_flag": false
   }
 ]
