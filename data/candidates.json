@@ -14137,7 +14137,7 @@
     "liquidity_usd": 11870.20039926457,
     "source_listed_at": "2026-12-27T19:39:44",
     "peak_liquidity_usd": 11870.20039926457,
-    "last_checked_at": "2026-12-30T03:27:44.910403+00:00",
+    "last_checked_at": "2026-12-30T19:26:19.267803+00:00",
     "rug_flag": false
   },
   {
@@ -14159,7 +14159,7 @@
     "liquidity_usd": 42385.15097035221,
     "source_listed_at": "2026-12-29T08:14:41",
     "peak_liquidity_usd": 42385.15097035221,
-    "last_checked_at": "2026-12-30T03:27:44.910403+00:00",
+    "last_checked_at": "2026-12-30T19:26:19.267803+00:00",
     "rug_flag": false
   },
   {
@@ -14189,11 +14189,11 @@
     "address": "8UXfRMP6ukgMzBQu8yBRTXDvettW4UhwJVHhoPwpocVG",
     "symbol": "RETARDS",
     "name": "retards",
-    "liquidity_usd": 21349.349539499064,
+    "liquidity_usd": 0.00019442950343748056,
     "source_listed_at": "2026-12-29T22:40:59",
     "peak_liquidity_usd": 21349.349539499064,
-    "last_checked_at": "2026-12-29T22:41:24.566839+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-30T19:26:19.267803+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-30T03:27:44.514406+00:00",
