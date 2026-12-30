@@ -14137,7 +14137,7 @@
     "liquidity_usd": 11870.20039926457,
     "source_listed_at": "2026-12-27T19:39:44",
     "peak_liquidity_usd": 11870.20039926457,
-    "last_checked_at": "2026-12-29T01:02:23.170009+00:00",
+    "last_checked_at": "2026-12-30T03:27:44.910403+00:00",
     "rug_flag": false
   },
   {
@@ -14159,7 +14159,7 @@
     "liquidity_usd": 42385.15097035221,
     "source_listed_at": "2026-12-29T08:14:41",
     "peak_liquidity_usd": 42385.15097035221,
-    "last_checked_at": "2026-12-29T08:14:44.993943+00:00",
+    "last_checked_at": "2026-12-30T03:27:44.910403+00:00",
     "rug_flag": false
   },
   {
@@ -14193,6 +14193,17 @@
     "source_listed_at": "2026-12-29T22:40:59",
     "peak_liquidity_usd": 21349.349539499064,
     "last_checked_at": "2026-12-29T22:41:24.566839+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-30T03:27:44.514406+00:00",
+    "address": "DZpcekMweNvUjSWMzFZzChvsK4gEZdZa915vvmCGdCUa",
+    "symbol": "2027",
+    "name": "Live Until 2027",
+    "liquidity_usd": 11279.854220066998,
+    "source_listed_at": "2026-12-30T03:27:34",
+    "peak_liquidity_usd": 11279.854220066998,
+    "last_checked_at": "2026-12-30T03:27:44.910403+00:00",
     "rug_flag": false
   }
 ]
