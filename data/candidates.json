@@ -14145,11 +14145,11 @@
     "address": "31TVQjEggwb9CVj9BnkCeN7yjpiG1xhL59Lds1aDbtuv",
     "symbol": "UGR",
     "name": "UNITED GOLD RESERVE",
-    "liquidity_usd": 10992.70010651547,
+    "liquidity_usd": 1.2012634271491454e-07,
     "source_listed_at": "2026-12-28T16:23:22",
     "peak_liquidity_usd": 10992.70010651547,
-    "last_checked_at": "2026-12-30T11:46:39.965472+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-31T00:59:19.104764+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2026-12-29T08:14:44.435660+00:00",
@@ -14170,7 +14170,7 @@
     "liquidity_usd": 0.0007261307234614947,
     "source_listed_at": "2026-12-29T08:14:11",
     "peak_liquidity_usd": 25898.23590251021,
-    "last_checked_at": "2026-12-30T11:46:39.965472+00:00",
+    "last_checked_at": "2026-12-31T00:59:19.104764+00:00",
     "rug_flag": true
   },
   {
@@ -14200,10 +14200,10 @@
     "address": "DZpcekMweNvUjSWMzFZzChvsK4gEZdZa915vvmCGdCUa",
     "symbol": "2027",
     "name": "Live Until 2027",
-    "liquidity_usd": 11279.854220066998,
+    "liquidity_usd": 1.4012859564500483e-05,
     "source_listed_at": "2026-12-30T03:27:34",
     "peak_liquidity_usd": 11279.854220066998,
-    "last_checked_at": "2026-12-30T03:27:44.910403+00:00",
-    "rug_flag": false
+    "last_checked_at": "2026-12-31T00:59:19.104764+00:00",
+    "rug_flag": true
   }
 ]
