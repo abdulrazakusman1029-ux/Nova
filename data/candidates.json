@@ -14159,7 +14159,7 @@
     "liquidity_usd": 42385.15097035221,
     "source_listed_at": "2026-12-29T08:14:41",
     "peak_liquidity_usd": 42385.15097035221,
-    "last_checked_at": "2026-12-30T19:26:19.267803+00:00",
+    "last_checked_at": "2026-12-31T07:54:10.383320+00:00",
     "rug_flag": false
   },
   {
@@ -14181,7 +14181,7 @@
     "liquidity_usd": 18481.361929277475,
     "source_listed_at": "2026-12-29T22:41:12",
     "peak_liquidity_usd": 18481.361929277475,
-    "last_checked_at": "2026-12-30T11:46:39.965472+00:00",
+    "last_checked_at": "2026-12-31T07:54:10.383320+00:00",
     "rug_flag": false
   },
   {
@@ -14205,5 +14205,16 @@
     "peak_liquidity_usd": 11279.854220066998,
     "last_checked_at": "2026-12-31T00:59:19.104764+00:00",
     "rug_flag": true
+  },
+  {
+    "discovered_at": "2026-12-31T07:54:09.925598+00:00",
+    "address": "A4mm1ABDEqW3ZVwQsiaNwdqmGcwR8i952GQjGFJPi2Pq",
+    "symbol": "LUDLOW",
+    "name": "Ludlow Institute",
+    "liquidity_usd": 20905.91172113977,
+    "source_listed_at": "2026-12-31T07:53:43",
+    "peak_liquidity_usd": 20905.91172113977,
+    "last_checked_at": "2026-12-31T07:54:10.383320+00:00",
+    "rug_flag": false
   }
 ]
