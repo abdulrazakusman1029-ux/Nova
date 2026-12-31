@@ -14148,7 +14148,7 @@
     "liquidity_usd": 1.2012634271491454e-07,
     "source_listed_at": "2026-12-28T16:23:22",
     "peak_liquidity_usd": 10992.70010651547,
-    "last_checked_at": "2026-12-31T00:59:19.104764+00:00",
+    "last_checked_at": "2026-12-31T16:19:03.544768+00:00",
     "rug_flag": true
   },
   {
@@ -14192,7 +14192,7 @@
     "liquidity_usd": 0.00019442950343748056,
     "source_listed_at": "2026-12-29T22:40:59",
     "peak_liquidity_usd": 21349.349539499064,
-    "last_checked_at": "2026-12-30T19:26:19.267803+00:00",
+    "last_checked_at": "2026-12-31T16:19:03.544768+00:00",
     "rug_flag": true
   },
   {
@@ -14215,6 +14215,17 @@
     "source_listed_at": "2026-12-31T07:53:43",
     "peak_liquidity_usd": 20905.91172113977,
     "last_checked_at": "2026-12-31T07:54:10.383320+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2026-12-31T16:19:02.851562+00:00",
+    "address": "FXHwwhSKxPSorbuJJFv28gGbr4W7pTvPKPkqtLNA7d3f",
+    "symbol": "SAM",
+    "name": "Self Aware Meme",
+    "liquidity_usd": 11313.829050141027,
+    "source_listed_at": "2026-12-31T16:18:45",
+    "peak_liquidity_usd": 11313.829050141027,
+    "last_checked_at": "2026-12-31T16:19:03.544768+00:00",
     "rug_flag": false
   }
 ]
