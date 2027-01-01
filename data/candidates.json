@@ -14189,10 +14189,10 @@
     "address": "8UXfRMP6ukgMzBQu8yBRTXDvettW4UhwJVHhoPwpocVG",
     "symbol": "RETARDS",
     "name": "retards",
-    "liquidity_usd": 0.00019442950343748056,
+    "liquidity_usd": 0.0001985789684900084,
     "source_listed_at": "2026-12-29T22:40:59",
     "peak_liquidity_usd": 21349.349539499064,
-    "last_checked_at": "2026-12-31T16:19:03.544768+00:00",
+    "last_checked_at": "2027-01-01T20:49:25.287940+00:00",
     "rug_flag": true
   },
   {
@@ -14203,7 +14203,7 @@
     "liquidity_usd": 1.4012859564500483e-05,
     "source_listed_at": "2026-12-30T03:27:34",
     "peak_liquidity_usd": 11279.854220066998,
-    "last_checked_at": "2026-12-31T22:37:44.362604+00:00",
+    "last_checked_at": "2027-01-01T20:49:25.287940+00:00",
     "rug_flag": true
   },
   {
@@ -14225,7 +14225,7 @@
     "liquidity_usd": 11313.829050141027,
     "source_listed_at": "2026-12-31T16:18:45",
     "peak_liquidity_usd": 11313.829050141027,
-    "last_checked_at": "2026-12-31T16:19:03.544768+00:00",
+    "last_checked_at": "2027-01-01T20:49:25.287940+00:00",
     "rug_flag": false
   },
   {
