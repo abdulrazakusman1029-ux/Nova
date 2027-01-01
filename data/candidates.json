@@ -14214,7 +14214,7 @@
     "liquidity_usd": 20905.91172113977,
     "source_listed_at": "2026-12-31T07:53:43",
     "peak_liquidity_usd": 20905.91172113977,
-    "last_checked_at": "2026-12-31T07:54:10.383320+00:00",
+    "last_checked_at": "2027-01-01T12:40:27.078151+00:00",
     "rug_flag": false
   },
   {
@@ -14248,6 +14248,28 @@
     "source_listed_at": "2027-01-01T03:44:34",
     "peak_liquidity_usd": 42301.763327888664,
     "last_checked_at": "2027-01-01T03:44:40.726627+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2027-01-01T12:40:26.733604+00:00",
+    "address": "6HU3AcFe2gV6daSfxb1P47ww3QhtZpSajiStkM4Mpz4G",
+    "symbol": "cbBTC",
+    "name": "Coinbase Wrapped BTC",
+    "liquidity_usd": 20491.2707093054,
+    "source_listed_at": "2027-01-01T12:40:20",
+    "peak_liquidity_usd": 20491.2707093054,
+    "last_checked_at": "2027-01-01T12:40:27.078151+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2027-01-01T12:40:26.733623+00:00",
+    "address": "3yS1PzHNCijaPEhGAmnfFpnFNwHbfLFais6rqHUey9yP",
+    "symbol": "BEYOND",
+    "name": "Beyond Wukong a martial arts hi",
+    "liquidity_usd": 19456.399489655054,
+    "source_listed_at": "2027-01-01T12:40:10",
+    "peak_liquidity_usd": 19456.399489655054,
+    "last_checked_at": "2027-01-01T12:40:27.078151+00:00",
     "rug_flag": false
   }
 ]
