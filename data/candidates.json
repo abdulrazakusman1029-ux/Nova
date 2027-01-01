@@ -14181,7 +14181,7 @@
     "liquidity_usd": 18481.361929277475,
     "source_listed_at": "2026-12-29T22:41:12",
     "peak_liquidity_usd": 18481.361929277475,
-    "last_checked_at": "2026-12-31T07:54:10.383320+00:00",
+    "last_checked_at": "2027-01-01T03:44:40.726627+00:00",
     "rug_flag": false
   },
   {
@@ -14226,6 +14226,28 @@
     "source_listed_at": "2026-12-31T16:18:45",
     "peak_liquidity_usd": 11313.829050141027,
     "last_checked_at": "2026-12-31T16:19:03.544768+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2027-01-01T03:44:40.168277+00:00",
+    "address": "3DQ4Yvsje9R6sEuaSBE7saiRtS1Mh2fjjcYm7QGGqHJ7",
+    "symbol": "HongKong",
+    "name": "HongKong",
+    "liquidity_usd": 10361.244432226664,
+    "source_listed_at": "2027-01-01T03:44:35",
+    "peak_liquidity_usd": 10361.244432226664,
+    "last_checked_at": "2027-01-01T03:44:40.726627+00:00",
+    "rug_flag": false
+  },
+  {
+    "discovered_at": "2027-01-01T03:44:40.168300+00:00",
+    "address": "BNL9AjRpxkg6bw5iD4vqTnA7ezUJCnGByRW3s9xWpump",
+    "symbol": "Pdvault",
+    "name": "PAYDAY VAULT",
+    "liquidity_usd": 42301.763327888664,
+    "source_listed_at": "2027-01-01T03:44:34",
+    "peak_liquidity_usd": 42301.763327888664,
+    "last_checked_at": "2027-01-01T03:44:40.726627+00:00",
     "rug_flag": false
   }
 ]
