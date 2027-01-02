@@ -14214,7 +14214,7 @@
     "liquidity_usd": 20905.91172113977,
     "source_listed_at": "2026-12-31T07:53:43",
     "peak_liquidity_usd": 20905.91172113977,
-    "last_checked_at": "2027-01-01T12:40:27.078151+00:00",
+    "last_checked_at": "2027-01-02T01:56:31.402866+00:00",
     "rug_flag": false
   },
   {
@@ -14233,11 +14233,11 @@
     "address": "3DQ4Yvsje9R6sEuaSBE7saiRtS1Mh2fjjcYm7QGGqHJ7",
     "symbol": "HongKong",
     "name": "HongKong",
-    "liquidity_usd": 10361.244432226664,
+    "liquidity_usd": 0.08766022101132362,
     "source_listed_at": "2027-01-01T03:44:35",
     "peak_liquidity_usd": 10361.244432226664,
-    "last_checked_at": "2027-01-01T03:44:40.726627+00:00",
-    "rug_flag": false
+    "last_checked_at": "2027-01-02T01:56:31.402866+00:00",
+    "rug_flag": true
   },
   {
     "discovered_at": "2027-01-01T03:44:40.168300+00:00",
@@ -14247,7 +14247,7 @@
     "liquidity_usd": 42301.763327888664,
     "source_listed_at": "2027-01-01T03:44:34",
     "peak_liquidity_usd": 42301.763327888664,
-    "last_checked_at": "2027-01-01T03:44:40.726627+00:00",
+    "last_checked_at": "2027-01-02T01:56:31.402866+00:00",
     "rug_flag": false
   },
   {
