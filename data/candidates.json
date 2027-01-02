@@ -14258,7 +14258,7 @@
     "liquidity_usd": 20491.2707093054,
     "source_listed_at": "2027-01-01T12:40:20",
     "peak_liquidity_usd": 20491.2707093054,
-    "last_checked_at": "2027-01-01T12:40:27.078151+00:00",
+    "last_checked_at": "2027-01-02T09:00:50.857934+00:00",
     "rug_flag": false
   },
   {
@@ -14269,7 +14269,18 @@
     "liquidity_usd": 19456.399489655054,
     "source_listed_at": "2027-01-01T12:40:10",
     "peak_liquidity_usd": 19456.399489655054,
-    "last_checked_at": "2027-01-01T12:40:27.078151+00:00",
+    "last_checked_at": "2027-01-02T09:00:50.857934+00:00",
     "rug_flag": false
+  },
+  {
+    "discovered_at": "2027-01-02T09:00:50.409898+00:00",
+    "address": "CUKfpH7qudH9RNXi6zgHcexD6LrEGYtVFu9DL2gVEx7q",
+    "symbol": "Greg",
+    "name": "Greg\ud83d\udc4d",
+    "liquidity_usd": 5.728346742673126e-05,
+    "source_listed_at": "2027-01-02T09:00:43",
+    "peak_liquidity_usd": 9254.752126101432,
+    "last_checked_at": "2027-01-02T09:00:50.857934+00:00",
+    "rug_flag": true
   }
 ]
